@@ -1,0 +1,6 @@
+{"issues": [
+ {"rule": "typescript:S2068", "component": "juice-shop:lib/insecurity.ts", "line": 42, "message": "Review this potentially hard-coded password.",
+  "tags": ["cwe"], "impacts": [{"softwareQuality": "SECURITY", "severity": "BLOCKER"}]},
+ {"rule": "typescript:S5852", "component": "juice-shop:routes/redirect.ts", "line": 18, "message": "Regex vulnerable to backtracking",
+  "tags": [], "impacts": [{"softwareQuality": "RELIABILITY", "severity": "MEDIUM"}]}
+]}

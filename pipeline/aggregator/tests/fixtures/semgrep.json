@@ -1,0 +1,8 @@
+{"results": [
+ {"check_id": "sequelize-raw-query-interpolation", "path": "targets/juice-shop/routes/login.ts",
+  "start": {"line": 34}, "extra": {"severity": "ERROR", "message": "Raw SQL query built with a template literal",
+  "metadata": {"cwe": "CWE-89: Improper Neutralization of Special Elements used in an SQL Command"}}},
+ {"check_id": "javascript.express.security.audit.express-open-redirect", "path": "targets/juice-shop/routes/redirect.ts",
+  "start": {"line": 18}, "extra": {"severity": "WARNING", "message": "Open redirect",
+  "metadata": {"cwe": ["CWE-601: URL Redirection to Untrusted Site"]}}}
+]}

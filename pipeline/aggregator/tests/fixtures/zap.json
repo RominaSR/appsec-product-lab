@@ -1,0 +1,7 @@
+{"site": [{"@name": "http://juice-shop:3000", "alerts": [
+ {"pluginid": "20019", "alert": "External Redirect", "riskcode": "3", "cweid": "601",
+  "instances": [{"uri": "http://juice-shop:3000/redirect?to=https://evil.example/?https://github.com/juice-shop/juice-shop", "param": "to"},
+                {"uri": "http://juice-shop:3000/redirect?to=https://other.example", "param": "to"}]},
+ {"pluginid": "10010", "alert": "Cookie No HttpOnly Flag", "riskcode": "1", "cweid": "1004",
+  "instances": [{"uri": "https://github.com/juice-shop/juice-shop", "param": "_octo"}]}
+]}]}

@@ -1,0 +1,170 @@
+PS C:\lab> docker run --rm -v "${PWD}/reports:/out" -v grype-db:/grype-db -e GRYPE_DB_CACHE_DIR=/grype-db anchore/grype:latest sbom:/out/sbom-juice-shop.cdx.json -o table
+Unable to find image 'anchore/grype:latest' locally
+latest: Pulling from anchore/grype
+cd43ac078bfc: Pull complete
+6ef857b47787: Pull complete
+4f85ae0922d9: Pull complete
+Digest: sha256:661583704a253c0448ed63998b5ea2cd9d5a76ee71eedc4aed439b8ce3e93a1c
+Status: Downloaded newer image for anchore/grype:latest
+NAME               INSTALLED         FIXED IN         TYPE  VULNERABILITY        SEVERITY    EPSS          RISK
+lodash             2.4.2             4.17.21          npm   GHSA-35jh-r3h4-6jhm  High        13.6% (96th)  10.0
+jsonwebtoken       0.1.0             4.2.2            npm   GHSA-c7hr-j4mj-j2w6  Critical    5.9% (93rd)   5.3
+jsonwebtoken       0.4.0             4.2.2            npm   GHSA-c7hr-j4mj-j2w6  Critical    5.9% (93rd)   5.3
+moment             2.0.0             2.11.2           npm   GHSA-87vv-r9j6-g5qv  Medium      6.5% (94th)   3.7
+lodash             2.4.2             4.17.12          npm   GHSA-jf85-cpcp-j695  Critical    3.9% (90th)   3.5
+moment             2.0.0             2.29.2           npm   GHSA-8hfj-j24r-96c4  High        4.4% (91st)   3.3
+moment             2.0.0             2.19.3           npm   GHSA-446m-mv8f-q348  High        2.8% (87th)   2.1
+sanitize-html      1.4.2             2.7.1            npm   GHSA-cgfm-xwp7-2cvr  High        1.6% (77th)   1.2
+lodash             2.4.2             4.17.5           npm   GHSA-fvqr-27wr-82fm  Medium      2.0% (81st)   1.1
+lodash             2.4.2             4.17.11          npm   GHSA-4xc9-xhrj-v574  High        1.4% (73rd)   1.0
+sanitize-html      1.4.2             2.3.1            npm   GHSA-rjqq-98f6-6j3r  Medium      2.0% (81st)   1.0
+sanitize-html      1.4.2             2.3.2            npm   GHSA-mjxr-4v3x-q3m4  Medium      1.8% (79th)   0.9
+basic-ftp          5.3.1             6.2.3            npm   GHSA-r4jh-29pc-gfqr  Medium      1.7% (78th)   0.9
+tar                6.2.1             8.0.0            npm   GHSA-mpg7-vg3p-wc3m  High        1.2% (69th)   0.9
+handlebars         4.7.9             4.7.10           npm   GHSA-8r5x-fm3f-whwj  Critical    0.9% (61st)   0.8
+express-jwt        0.1.3             6.0.0            npm   GHSA-6g6m-m6h5-w9gf  High        1.1% (66th)   0.8
+ws                 8.21.0            8.23.0           npm   GHSA-37g9-w4hg-h9qr  High        1.0% (64th)   0.7
+tar                6.2.1             8.0.0            npm   GHSA-gvrf-jx37-rjv5  High        0.9% (62nd)   0.7
+tar                6.2.1             8.0.0            npm   GHSA-hqgx-p3r3-2cfg  High        0.9% (62nd)   0.7
+engine.io          6.6.11            6.6.12           npm   GHSA-v775-f652-7rv6  High        0.9% (61st)   0.7
+tar                6.2.1             8.0.0            npm   GHSA-mhqm-9wj8-w7r4  High        0.9% (61st)   0.7
+sanitize-html      1.4.2             1.11.4           npm   GHSA-xc6g-ggrc-qq4r  Medium      1.3% (72nd)   0.7
+tar                6.2.1             8.0.2            npm   GHSA-7c32-79xj-j3jp  High        0.9% (60th)   0.6
+engine.io          6.6.11            6.6.13           npm   GHSA-c8pq-854x-25q2  High        0.8% (58th)   0.6
+tar                6.2.1             8.0.0            npm   GHSA-343g-5v7x-x325  High        0.8% (59th)   0.6
+tar                6.2.1             8.0.0            npm   GHSA-5qxq-cgm8-6j7r  High        0.8% (59th)   0.6
+undici             5.29.0            6.27.0           npm   GHSA-vxpw-j846-p89q  High        0.8% (57th)   0.6
+tar                6.2.1             8.0.0            npm   GHSA-xm6h-2993-3ch9  High        0.8% (58th)   0.6
+tar                6.2.1             8.0.0            npm   GHSA-9239-v992-p74f  High        0.8% (58th)   0.6
+notevil            1.3.3                              npm   GHSA-8g4m-cjm2-96wq  Medium      1.0% (64th)   0.6
+crypto-js          3.3.0             4.2.0            npm   GHSA-xwcq-pm8m-c4vf  Critical    0.6% (52nd)   0.6
+handlebars         4.7.9             4.7.10           npm   GHSA-p8wg-vrv2-v86f  Critical    0.6% (49th)   0.5
+undici             5.29.0            6.24.0           npm   GHSA-vrm6-8vpv-qv8q  High        0.7% (55th)   0.5
+sanitize-html      1.4.2             2.12.1           npm   GHSA-rm97-x556-q36h  Medium      1.0% (64th)   0.5
+tar                6.2.1             8.0.0            npm   GHSA-wpwg-r92p-fjjh  High        0.7% (54th)   0.5
+glob               7.2.3             14.0.6           npm   GHSA-c6wh-w8c3-cv3g  Medium      0.9% (61st)   0.5
+tar                6.2.1             8.0.0            npm   GHSA-qv2w-fc3h-pm27  High        0.7% (54th)   0.5
+tar                6.2.1             7.5.19           npm   GHSA-23hp-3jrh-7fpw  Critical    0.6% (49th)   0.5
+tar                6.2.1             7.5.7            npm   GHSA-34x7-hfp2-rc4v  High        0.6% (50th)   0.5
+tar                6.2.1             8.0.0            npm   GHSA-9hmx-4f52-v64x  High        0.6% (52nd)   0.5
+sanitize-html      1.4.2             1.4.3            npm   GHSA-3j7m-hmh3-9jmp  Medium      0.8% (59th)   0.5
+gcc-14-base        14.2.0-19         (won't fix)      deb   CVE-2026-95619       High        0.6% (50th)   0.5
+libgcc-s1          14.2.0-19         (won't fix)      deb   CVE-2026-95619       High        0.6% (50th)   0.5
+libgomp1           14.2.0-19         (won't fix)      deb   CVE-2026-95619       High        0.6% (50th)   0.5
+libstdc++6         14.2.0-19         (won't fix)      deb   CVE-2026-95619       High        0.6% (50th)   0.5
+crypto-js          3.3.0             4.0.0            npm   GHSA-rg76-677x-56q9  Critical    0.5% (44th)   0.5
+hbs                4.2.1                              npm   GHSA-7f5c-rpf4-86p8  Medium      1.0% (63rd)   0.4
+undici             5.29.0            6.24.0           npm   GHSA-v9p9-hfj2-hcw8  High        0.6% (48th)   0.4
+jsonwebtoken       0.1.0             9.0.0            npm   GHSA-8cf7-32gw-wr33  High        0.5% (46th)   0.4
+jsonwebtoken       0.4.0             9.0.0            npm   GHSA-8cf7-32gw-wr33  High        0.5% (46th)   0.4
+js-yaml            3.15.0            3.15.2           npm   GHSA-2883-xcg3-v3hh  High        0.6% (47th)   0.4
+jsonwebtoken       0.1.0             9.0.0            npm   GHSA-hjrf-2m68-5959  Medium      0.8% (59th)   0.4
+jsonwebtoken       0.4.0             9.0.0            npm   GHSA-hjrf-2m68-5959  Medium      0.8% (59th)   0.4
+tar                6.2.1             7.5.10           npm   GHSA-qffp-2rhf-9h96  High        0.5% (44th)   0.4
+qs                 6.15.3            6.16.0           npm   GHSA-4mjr-xmp4-gh2g  Medium      0.7% (54th)   0.4
+brace-expansion    1.1.18            1.1.19           npm   GHSA-6j4f-fj2g-mc7p  High        0.5% (43rd)   0.4
+brace-expansion    1.1.18            1.1.20           npm   GHSA-qhr7-859c-m2p7  High        0.5% (43rd)   0.4
+compression        1.8.1             1.8.2            npm   GHSA-vc2v-76pw-4v95  High        0.5% (42nd)   0.4
+body-parser        1.20.6            1.20.9           npm   GHSA-27r3-jxmh-p828  High        0.5% (42nd)   0.4
+tar                6.2.1             7.5.18           npm   GHSA-8x88-c5mf-7j5w  High        0.4% (39th)   0.3
+tar                6.2.1             7.5.21           npm   GHSA-r292-9mhp-454m  High        0.5% (40th)   0.3
+multer             2.4.0             2.5.0            npm   GHSA-q7qp-rjg7-q26m  High        0.4% (40th)   0.3
+gcc-14-base        14.2.0-19         (won't fix)      deb   CVE-2026-114691      Medium      0.6% (51st)   0.3
+libgcc-s1          14.2.0-19         (won't fix)      deb   CVE-2026-114691      Medium      0.6% (51st)   0.3
+libgomp1           14.2.0-19         (won't fix)      deb   CVE-2026-114691      Medium      0.6% (51st)   0.3
+libstdc++6         14.2.0-19         (won't fix)      deb   CVE-2026-114691      Medium      0.6% (51st)   0.3
+qs                 6.15.3            6.16.1           npm   GHSA-6pq8-jhm2-2vcw  Medium      0.6% (51st)   0.3
+jsonwebtoken       0.1.0             9.0.0            npm   GHSA-qwph-4952-7xr6  Medium      0.6% (49th)   0.3
+jsonwebtoken       0.4.0             9.0.0            npm   GHSA-qwph-4952-7xr6  Medium      0.6% (49th)   0.3
+tar                6.2.1             8.0.0            npm   GHSA-ffhw-4r4q-5cwv  High        0.4% (39th)   0.3
+libssl3t64         3.5.10-1~deb13u1  (won't fix)      deb   CVE-2026-121481      Medium      0.6% (49th)   0.3
+gcc-14-base        14.2.0-19         (won't fix)      deb   CVE-2026-102010      High        0.4% (39th)   0.3
+libgcc-s1          14.2.0-19         (won't fix)      deb   CVE-2026-102010      High        0.4% (39th)   0.3
+libgomp1           14.2.0-19         (won't fix)      deb   CVE-2026-102010      High        0.4% (39th)   0.3
+libstdc++6         14.2.0-19         (won't fix)      deb   CVE-2026-102010      High        0.4% (39th)   0.3
+tar                6.2.1             7.5.3            npm   GHSA-8qq5-rm4j-mr97  High        0.4% (33rd)   0.3
+basic-ftp          5.3.1             6.2.4            npm   GHSA-5pm8-86m8-9m6r  Medium      0.6% (48th)   0.3
+basic-ftp          5.3.1             6.2.1            npm   GHSA-c475-qrg2-pj4r  High        0.4% (32nd)   0.3
+libc6              2.41-12+deb13u5                    deb   CVE-2018-20796       Negligible  5.8% (93rd)   0.3
+qs                 6.15.3            6.16.0           npm   GHSA-x5fp-wj9c-mxmx  Medium      0.5% (47th)   0.3
+libc6              2.41-12+deb13u5   (won't fix)      deb   CVE-2026-146837      High        0.4% (31st)   0.3
+undici             5.29.0            6.24.0           npm   GHSA-2mjp-6q6p-2qxm  Medium      0.4% (40th)   0.3
+undici             5.29.0            6.23.0           npm   GHSA-g9mf-h72j-4rw9  Medium      0.5% (41st)   0.2
+moment             2.30.1            2.31.0           npm   GHSA-4p3w-j4w9-5jqw  Medium      0.5% (41st)   0.2
+libc6              2.41-12+deb13u5   2.41-12+deb13u6  deb   CVE-2026-124024      Medium      0.4% (39th)   0.2
+tar                6.2.1             7.5.8            npm   GHSA-83g3-92jg-28cx  High        0.3% (27th)   0.2
+proxy-addr         2.0.7             2.0.8            npm   GHSA-jqcg-44mw-7w3h  Critical    0.3% (18th)   0.2
+libc6              2.41-12+deb13u5   2.41-12+deb13u6  deb   CVE-2026-121758      Medium      0.4% (38th)   0.2
+ip-address         10.4.0            10.5.1           npm   GHSA-2vr4-cq9g-pvrc  Medium      0.4% (34th)   0.2
+brace-expansion    1.1.18            1.1.21           npm   GHSA-q2hr-2g5m-vwhr  Medium      0.4% (39th)   0.2
+sanitize-html      1.4.2             2.18.0           npm   GHSA-x3q4-9hxx-gx8m  Medium      0.4% (39th)   0.2
+tar                6.2.1             7.5.11           npm   GHSA-9ppj-qmqm-q256  High        0.3% (22nd)   0.2
+uuid               8.3.2             11.1.1           npm   GHSA-w5hq-g745-h8pq  Medium      0.4% (33rd)   0.2
+@fastify/busboy    2.1.1             3.2.1            npm   GHSA-x8mw-p69m-v3mx  High        0.3% (23rd)   0.2
+tar                6.2.1             7.5.18           npm   GHSA-w8wr-v893-vjvp  Medium      0.4% (38th)   0.2
+ip-address         10.4.0            10.5.1           npm   GHSA-rpw4-54j3-4h4q  Medium      0.4% (34th)   0.2
+ip-address         10.4.0            10.7.1           npm   GHSA-h3mg-xc3c-68pw  Medium      0.4% (34th)   0.2
+libc6              2.41-12+deb13u5   2.41-12+deb13u6  deb   CVE-2026-121757      Medium      0.4% (35th)   0.2
+tar                6.2.1             7.5.4            npm   GHSA-r6q2-hw4h-h46w  High        0.3% (19th)   0.2
+ip-address         10.4.0            10.7.1           npm   GHSA-j6r3-76f7-8jcv  Medium      0.4% (32nd)   0.2
+libc6              2.41-12+deb13u5   2.41-12+deb13u6  deb   CVE-2026-84243       High        0.3% (22nd)   0.2
+file-type          16.5.4            21.3.1           npm   GHSA-5v7r-6r5c-r473  Medium      0.4% (32nd)   0.2
+gcc-14-base        14.2.0-19         (won't fix)      deb   CVE-2026-115456      Low         0.5% (47th)   0.2
+libgcc-s1          14.2.0-19         (won't fix)      deb   CVE-2026-115456      Low         0.5% (47th)   0.2
+libgomp1           14.2.0-19         (won't fix)      deb   CVE-2026-115456      Low         0.5% (47th)   0.2
+libstdc++6         14.2.0-19         (won't fix)      deb   CVE-2026-115456      Low         0.5% (47th)   0.2
+tar                6.2.1             7.5.17           npm   GHSA-gvwx-54wh-qm9j  Medium      0.4% (31st)   0.2
+libc6              2.41-12+deb13u5   2.41-12+deb13u6  deb   CVE-2026-136270      High        0.2% (15th)   0.2
+undici             5.29.0            6.29.1           npm   GHSA-qrxm-fqhp-jwvm  High        0.2% (15th)   0.2
+morgan             1.11.0            1.12.1           npm   GHSA-9f6g-j8ch-79g4  Medium      0.3% (30th)   0.2
+ip-address         10.4.0            10.7.4           npm   GHSA-rxp7-6hxx-x8q5  Medium      0.3% (26th)   0.2
+sanitize-html      1.4.2             2.0.0-beta       npm   GHSA-qhxp-v273-g94h  Medium      0.3% (26th)   0.2
+undici             5.29.0            6.29.1           npm   GHSA-9fm3-97px-rjf6  Medium      0.3% (26th)   0.2
+jws                0.2.6             3.2.3            npm   GHSA-869p-cjfg-cm3x  High        0.2% (14th)   0.2
+libc6              2.41-12+deb13u5                    deb   CVE-2019-1010022     Negligible  3.2% (88th)   0.2
+handlebars         4.7.9             4.7.10           npm   GHSA-xw65-4hp5-5hc7  Medium      0.3% (28th)   0.2
+libc6              2.41-12+deb13u5                    deb   CVE-2019-1010024     Negligible  3.2% (88th)   0.2
+sanitize-html      1.4.2             2.17.6           npm   GHSA-jxwj-j7wr-gfrw  Medium      0.3% (22nd)   0.2
+morgan             1.11.0            1.12.0           npm   GHSA-jxfw-x594-9x9m  Medium      0.3% (25th)   0.2
+libc6              2.41-12+deb13u5                    deb   CVE-2019-1010023     Negligible  3.1% (88th)   0.2
+libc6              2.41-12+deb13u5   (won't fix)      deb   CVE-2026-146838      High        0.2% (9th)    0.1
+libc6              2.41-12+deb13u5   2.41-12+deb13u6  deb   CVE-2026-126765      Low         0.4% (39th)   0.1
+libssl3t64         3.5.10-1~deb13u1  (won't fix)      deb   CVE-2026-95690       Medium      0.3% (20th)   0.1
+libc6              2.41-12+deb13u5   2.41-12+deb13u6  deb   CVE-2026-115819      Medium      0.3% (22nd)   0.1
+undici             5.29.0            6.27.0           npm   GHSA-p88m-4jfj-68fv  Medium      0.3% (18th)   0.1
+undici             5.29.0            6.29.1           npm   GHSA-2m5v-pch6-74hx  High        0.2% (8th)    0.1
+sanitize-html      1.4.2             2.18.0           npm   GHSA-cv27-6wvh-8x7j  Medium      0.3% (19th)   0.1
+libc6              2.41-12+deb13u5                    deb   CVE-2010-4756        Negligible  2.6% (86th)   0.1
+libc6              2.41-12+deb13u5   (won't fix)      deb   CVE-2026-145112      Low         0.4% (35th)   0.1
+libc6              2.41-12+deb13u5   2.41-12+deb13u6  deb   CVE-2026-100290      Low         0.4% (34th)   0.1
+libc6              2.41-12+deb13u5   (won't fix)      deb   CVE-2026-148716      Low         0.4% (38th)   0.1
+gcc-14-base        14.2.0-19         (won't fix)      deb   CVE-2026-125709      Medium      0.3% (21st)   0.1
+libgcc-s1          14.2.0-19         (won't fix)      deb   CVE-2026-125709      Medium      0.3% (21st)   0.1
+libgomp1           14.2.0-19         (won't fix)      deb   CVE-2026-125709      Medium      0.3% (21st)   0.1
+libstdc++6         14.2.0-19         (won't fix)      deb   CVE-2026-125709      Medium      0.3% (21st)   0.1
+undici             5.29.0            6.24.0           npm   GHSA-4992-7rv2-5pvq  Medium      0.3% (18th)   0.1
+libc6              2.41-12+deb13u5                    deb   CVE-2019-1010025     Negligible  2.5% (85th)   0.1
+libc6              2.41-12+deb13u5                    deb   CVE-2019-9192        Negligible  2.4% (85th)   0.1
+gcc-14-base        14.2.0-19         (won't fix)      deb   CVE-2026-114690      Medium      0.2% (9th)    0.1
+libgcc-s1          14.2.0-19         (won't fix)      deb   CVE-2026-114690      Medium      0.2% (9th)    0.1
+libgomp1           14.2.0-19         (won't fix)      deb   CVE-2026-114690      Medium      0.2% (9th)    0.1
+libstdc++6         14.2.0-19         (won't fix)      deb   CVE-2026-114690      Medium      0.2% (9th)    0.1
+@fastify/busboy    2.1.1             3.2.2            npm   GHSA-gxm5-99cw-xjw9  Medium      0.2% (9th)    0.1
+undici             5.29.0            6.28.0           npm   GHSA-v3r7-h72x-cjcm  Medium      0.2% (8th)    < 0.1
+tar                6.2.1             7.5.16           npm   GHSA-vmf3-w455-68vh  Medium      0.2% (4th)    < 0.1
+undici             5.29.0            6.28.0           npm   GHSA-m8rv-5g2x-5cg5  Medium      0.2% (7th)    < 0.1
+undici             5.29.0            6.28.0           npm   GHSA-8xcm-r25x-g524  Medium      0.2% (5th)    < 0.1
+undici             5.29.0            6.27.0           npm   GHSA-g8m3-5g58-fq7m  Low         0.2% (15th)   < 0.1
+undici             5.29.0            6.27.0           npm   GHSA-35p6-xmwp-9g52  Low         0.2% (13th)   < 0.1
+undici             5.29.0            6.28.1           npm   GHSA-r53p-7pc4-xj5r  Low         0.2% (12th)   < 0.1
+@tootallnate/once  1.1.2             2.0.1            npm   GHSA-vpq2-c234-7xj6  Low         0.1% (2nd)    < 0.1
+gcc-14-base        14.2.0-19         (won't fix)      deb   CVE-2026-115455      Negligible  0.5% (46th)   < 0.1
+libgcc-s1          14.2.0-19         (won't fix)      deb   CVE-2026-115455      Negligible  0.5% (46th)   < 0.1
+libgomp1           14.2.0-19         (won't fix)      deb   CVE-2026-115455      Negligible  0.5% (46th)   < 0.1
+libstdc++6         14.2.0-19         (won't fix)      deb   CVE-2026-115455      Negligible  0.5% (46th)   < 0.1
+marsdb             0.6.11                             npm   GHSA-5mrr-rgp6-x4gr  Critical    N/A           N/A
+js-yaml            3.15.0            3.15.1           npm   GHSA-5p4m-2wfm-xmqj  High        N/A           N/A
+jws                0.2.6             3.0.0            npm   GHSA-gjcw-v447-2w7q  High        N/A           N/A
+zod                4.4.3             4.6.6            npm   GHSA-mrhx-c7xc-m3w5  High        N/A           N/A
+base64url          0.0.6             3.0.0            npm   GHSA-rvg8-pwq2-xj7q  Medium      N/A           N/A
+PS C:\lab>

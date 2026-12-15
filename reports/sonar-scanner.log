@@ -1,0 +1,113 @@
+PS C:\lab> docker run --rm --network appsec-net -e SONAR_HOST_URL="http://sonarqube:9000" -e SONAR_TOKEN=$env:SONAR_TOKEN -v "${PWD}/targets/juice-shop:/usr/src" sonarsource/sonar-scanner-cli "-Dsonar.projectKey=juice-shop" "-Dsonar.sources=routes,lib,models,server.ts" "-Dsonar.scm.disabled=true"
+16:05:04.351 INFO  Scanner configuration file: /opt/sonar-scanner/conf/sonar-scanner.properties
+16:05:04.354 INFO  Project root configuration file: NONE
+16:05:04.361 INFO  SonarScanner CLI 8.5.0.16571
+16:05:04.366 INFO  Linux 6.18.58.1-microsoft-standard-WSL2 amd64
+16:05:04.824 INFO  Communicating with SonarQube Community Build 26.12.0.136340
+16:05:04.825 INFO  JRE provisioning: os[linux], arch[x86_64]
+16:05:06.204 INFO  Starting SonarScanner Engine...
+16:05:06.205 INFO  Java 21.0.13.1 Eclipse Adoptium (64-bit)
+16:05:06.659 INFO  Load global settings
+16:05:06.721 INFO  Load global settings (done) | time=61ms
+16:05:06.726 INFO  Server id: 147B411E-AaJ6HVuM-Yw7uNhoOA26
+16:05:06.909 INFO  Loading required plugins
+16:05:06.909 INFO  Load plugins index
+16:05:06.974 INFO  Load plugins index (done) | time=64ms
+16:05:06.975 INFO  Load/download plugins
+16:05:07.221 INFO  Load/download plugins (done) | time=246ms
+16:05:07.413 INFO  Load project settings for component key: 'juice-shop'
+16:05:07.431 INFO  Load project settings for component key: 'juice-shop' (done) | time=17ms
+16:05:07.449 INFO  Process project properties
+16:05:17.224 INFO  Process project properties (done) | time=9775ms
+16:05:17.233 INFO  Project key: juice-shop
+16:05:17.233 INFO  Base dir: /usr/src
+16:05:17.233 INFO  Working dir: /tmp/.scannerwork
+16:05:17.635 INFO  Load quality profiles
+16:05:17.717 INFO  Load quality profiles (done) | time=81ms
+16:05:17.731 INFO  Load active rules
+16:05:17.908 INFO  Load active rules (done) | time=178ms
+16:05:17.913 INFO  Load analysis cache
+16:05:17.922 INFO  Load analysis cache (404) | time=8ms
+16:05:18.042 INFO  Preprocessing files...
+16:05:19.393 INFO  1 language detected in 114 preprocessed files (done) | time=1350ms
+16:05:19.395 INFO  Loading plugins for detected languages
+16:05:19.395 INFO  Load/download plugins
+16:05:19.855 INFO  Load/download plugins (done) | time=460ms
+16:05:19.924 INFO  Load project repositories
+16:05:19.983 INFO  Load project repositories (done) | time=59ms
+16:05:20.000 INFO  Indexing files...
+16:05:20.000 INFO  Project configuration:
+16:05:21.930 INFO  114 files indexed (done) | time=1930ms
+16:05:21.931 INFO  Quality profile for ts: Sonar way core
+16:05:21.934 INFO  ------------- Run sensors on module juice-shop
+16:05:21.957 INFO  Load metrics repository
+16:05:21.982 INFO  Load metrics repository (done) | time=23ms
+16:05:22.115 INFO  Sensor IaC YAML File Type Classification Sensor [iac]
+16:05:22.117 INFO  Sensor IaC YAML File Type Classification Sensor [iac] (done) | time=2ms
+16:05:22.118 INFO  Sensor IaC hadolint report Sensor [iac]
+16:05:22.118 INFO  Sensor IaC hadolint report Sensor [iac] (done) | time=0ms
+16:05:22.118 INFO  Sensor Java Config Sensor [iac]
+16:05:22.118 INFO  There are no files to be analyzed for the Java language
+16:05:22.118 INFO  Sensor Java Config Sensor [iac] (done) | time=0ms
+16:05:22.118 INFO  Sensor IaC Docker Sensor [iac]
+16:05:22.121 INFO  There are no files to be analyzed for the Docker language
+16:05:22.121 INFO  Sensor IaC Docker Sensor [iac] (done) | time=2ms
+16:05:22.121 INFO  Sensor TextAndSecretsSensor [text]
+16:05:22.131 INFO  Available processors: 32
+16:05:22.132 INFO  Using 32 threads for analysis.
+16:05:22.284 INFO  The property "sonar.tests" is not set. To improve the analysis accuracy, we categorize a file as a test file if any of the following is true:
+  * The filename starts with "test"
+  * The filename contains "test." or "tests."
+  * Any directory in the file path is named: "doc", "docs", "test", "tests", "mock" or "mocks"
+  * Any directory in the file path has a name ending in "test" or "tests"
+
+16:05:22.302 INFO  Start fetching files for the text and secrets analysis
+16:05:22.306 INFO  Using Git CLI to retrieve dirty files
+16:05:22.327 WARN  Retrieving only language associated files, make sure to run the analysis inside a git repository to make use of inclusions specified via "sonar.text.inclusions"
+16:05:22.327 INFO  Starting the text and secrets analysis
+16:05:22.328 INFO  114 source files to be analyzed for the text and secrets analysis
+16:05:27.447 INFO  114/114 source files have been analyzed for the text and secrets analysis
+16:05:27.454 INFO  Sensor TextAndSecretsSensor [text] (done) | time=5333ms
+16:05:27.455 INFO  ------------- Run sensors on project
+16:05:27.554 INFO  Sensor JavaScript/TypeScript/CSS analysis [javascript]
+16:05:27.703 INFO  Detected os: Linux arch: amd64 alpine: false. Platform: LINUX_X64
+16:05:27.703 INFO  Deploy location /opt/sonar-scanner/.sonar/js/node-runtime, tagetRuntime: /opt/sonar-scanner/.sonar/js/node-runtime/node,  version: /opt/sonar-scanner/.sonar/js/node-runtime/version.txt
+16:05:29.555 INFO  Using embedded Node.js runtime.
+16:05:29.555 INFO  Using Node.js executable: '/opt/sonar-scanner/.sonar/js/node-runtime/node'.
+16:05:31.459 INFO  Memory configuration: OS (15821 MB), Node.js (4288 MB).
+16:05:31.466 INFO  gRPC analyze-project server listening on 127.0.0.1:41579
+16:05:31.552 INFO  Plugin version: [14.6.0.46571]
+16:05:41.678 INFO  Found 3 tsconfig.json file(s): [/usr/src/frontend/tsconfig.json, /usr/src/test/cypress/tsconfig.json, /usr/src/tsconfig.json]
+16:07:25.970 INFO  114 source files to be analyzed
+16:07:25.970 INFO  Creating TypeScript(6.0.3) program with configuration file /usr/src/frontend/tsconfig.json [lib: lib.es2024.d.ts, lib.dom.d.ts]
+16:07:25.970 INFO  Discovered referenced tsconfig: /usr/src/frontend/src/tsconfig.app.json
+16:07:25.970 INFO  Discovered referenced tsconfig: /usr/src/frontend/src/tsconfig.spec.json
+16:07:25.970 INFO  No files to analyze from tsconfig /usr/src/frontend/tsconfig.json
+16:07:25.971 INFO  Creating TypeScript(6.0.3) program with configuration file /usr/src/test/cypress/tsconfig.json [lib: lib.es5.d.ts, lib.dom.d.ts, lib.es2018.d.ts]
+16:07:25.971 INFO  Analyzing 2 file(s) from tsconfig /usr/src/test/cypress/tsconfig.json (67 total files in program)
+16:07:25.971 INFO  Creating TypeScript(6.0.3) program with configuration file /usr/src/tsconfig.json [lib: lib.es2020.d.ts]
+16:07:25.971 INFO  Analyzing 112 file(s) from tsconfig /usr/src/tsconfig.json (274 total files in program)
+16:07:25.971 INFO  114/114 source files have been analyzed
+16:07:25.996 INFO  Hit the cache for 0 out of 114
+16:07:25.997 INFO  Miss the cache for 114 out of 114: ANALYSIS_MODE_INELIGIBLE [114/114]
+16:07:25.997 INFO  Sensor JavaScript/TypeScript/CSS analysis [javascript] (done) | time=118442ms
+16:07:25.997 INFO  Sensor IaC Project Sensor [iac]
+16:07:25.998 INFO  Sensor IaC Project Sensor [iac] (done) | time=0ms
+16:07:25.998 INFO  Sensor Zero Coverage Sensor
+16:07:26.010 INFO  Sensor Zero Coverage Sensor (done) | time=12ms
+16:07:26.010 INFO  ------------- Gather SCA dependencies on project
+16:07:26.014 INFO  Dependency analysis skipped
+16:07:26.016 INFO  SCM Publisher is disabled
+16:07:26.023 INFO  CPD Executor 11 files had no CPD blocks
+16:07:26.023 INFO  CPD Executor Calculating CPD for 103 files
+16:07:26.052 INFO  CPD Executor CPD calculation finished (done) | time=30ms
+16:07:29.139 INFO  Analysis report generated in 3078ms, dir size=1.2 MB
+16:07:29.219 INFO  Analysis report compressed in 80ms, zip size=704.5 kB
+16:07:29.280 INFO  Analysis report uploaded in 60ms
+16:07:29.280 INFO  ANALYSIS SUCCESSFUL, you can find the results at: http://sonarqube:9000/dashboard?id=juice-shop
+16:07:29.280 INFO  Note that you will be able to access the updated dashboard once the server has processed the submitted analysis report
+16:07:29.280 INFO  More about the report processing at http://sonarqube:9000/api/ce/task?id=b20ea990-a9dd-4d04-abb4-2c759fd47f11
+16:07:29.345 INFO  Analysis total time: 2:23.113 min
+16:07:29.347 INFO  SonarScanner Engine completed successfully
+16:07:29.357 INFO  EXECUTION SUCCESS
+16:07:29.358 INFO  Total time: 2:25.008s

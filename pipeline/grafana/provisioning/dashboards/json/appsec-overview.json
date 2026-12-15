@@ -1,0 +1,378 @@
+{
+  "uid": "appsec-overview",
+  "title": "AppSec findings overview",
+  "schemaVersion": 39,
+  "time": {
+    "from": "now-30d",
+    "to": "now"
+  },
+  "tags": [
+    "appsec"
+  ],
+  "panels": [
+    {
+      "type": "stat",
+      "title": "Open P1",
+      "datasource": {
+        "type": "grafana-postgresql-datasource",
+        "uid": "appsec-pg"
+      },
+      "gridPos": {
+        "x": 0,
+        "y": 0,
+        "w": 6,
+        "h": 4
+      },
+      "targets": [
+        {
+          "refId": "A",
+          "datasource": {
+            "type": "grafana-postgresql-datasource",
+            "uid": "appsec-pg"
+          },
+          "format": "table",
+          "rawQuery": true,
+          "editorMode": "code",
+          "rawSql": "SELECT count(*) AS \"P1\" FROM finding WHERE priority = 'P1' AND status = 'open'"
+        }
+      ],
+      "fieldConfig": {
+        "defaults": {
+          "color": {
+            "mode": "fixed",
+            "fixedColor": "red"
+          }
+        },
+        "overrides": []
+      },
+      "options": {
+        "colorMode": "background",
+        "reduceOptions": {
+          "calcs": [
+            "lastNotNull"
+          ]
+        }
+      }
+    },
+    {
+      "type": "stat",
+      "title": "Open P2",
+      "datasource": {
+        "type": "grafana-postgresql-datasource",
+        "uid": "appsec-pg"
+      },
+      "gridPos": {
+        "x": 6,
+        "y": 0,
+        "w": 6,
+        "h": 4
+      },
+      "targets": [
+        {
+          "refId": "A",
+          "datasource": {
+            "type": "grafana-postgresql-datasource",
+            "uid": "appsec-pg"
+          },
+          "format": "table",
+          "rawQuery": true,
+          "editorMode": "code",
+          "rawSql": "SELECT count(*) AS \"P2\" FROM finding WHERE priority = 'P2' AND status = 'open'"
+        }
+      ],
+      "fieldConfig": {
+        "defaults": {
+          "color": {
+            "mode": "fixed",
+            "fixedColor": "orange"
+          }
+        },
+        "overrides": []
+      },
+      "options": {
+        "colorMode": "background",
+        "reduceOptions": {
+          "calcs": [
+            "lastNotNull"
+          ]
+        }
+      }
+    },
+    {
+      "type": "stat",
+      "title": "Open P3",
+      "datasource": {
+        "type": "grafana-postgresql-datasource",
+        "uid": "appsec-pg"
+      },
+      "gridPos": {
+        "x": 12,
+        "y": 0,
+        "w": 6,
+        "h": 4
+      },
+      "targets": [
+        {
+          "refId": "A",
+          "datasource": {
+            "type": "grafana-postgresql-datasource",
+            "uid": "appsec-pg"
+          },
+          "format": "table",
+          "rawQuery": true,
+          "editorMode": "code",
+          "rawSql": "SELECT count(*) AS \"P3\" FROM finding WHERE priority = 'P3' AND status = 'open'"
+        }
+      ],
+      "fieldConfig": {
+        "defaults": {
+          "color": {
+            "mode": "fixed",
+            "fixedColor": "yellow"
+          }
+        },
+        "overrides": []
+      },
+      "options": {
+        "colorMode": "background",
+        "reduceOptions": {
+          "calcs": [
+            "lastNotNull"
+          ]
+        }
+      }
+    },
+    {
+      "type": "stat",
+      "title": "Open P4",
+      "datasource": {
+        "type": "grafana-postgresql-datasource",
+        "uid": "appsec-pg"
+      },
+      "gridPos": {
+        "x": 18,
+        "y": 0,
+        "w": 6,
+        "h": 4
+      },
+      "targets": [
+        {
+          "refId": "A",
+          "datasource": {
+            "type": "grafana-postgresql-datasource",
+            "uid": "appsec-pg"
+          },
+          "format": "table",
+          "rawQuery": true,
+          "editorMode": "code",
+          "rawSql": "SELECT count(*) AS \"P4\" FROM finding WHERE priority = 'P4' AND status = 'open'"
+        }
+      ],
+      "fieldConfig": {
+        "defaults": {
+          "color": {
+            "mode": "fixed",
+            "fixedColor": "blue"
+          }
+        },
+        "overrides": []
+      },
+      "options": {
+        "colorMode": "background",
+        "reduceOptions": {
+          "calcs": [
+            "lastNotNull"
+          ]
+        }
+      }
+    },
+    {
+      "type": "barchart",
+      "title": "Findings by tool and severity",
+      "datasource": {
+        "type": "grafana-postgresql-datasource",
+        "uid": "appsec-pg"
+      },
+      "gridPos": {
+        "x": 0,
+        "y": 4,
+        "w": 12,
+        "h": 9
+      },
+      "targets": [
+        {
+          "refId": "A",
+          "datasource": {
+            "type": "grafana-postgresql-datasource",
+            "uid": "appsec-pg"
+          },
+          "format": "table",
+          "rawQuery": true,
+          "editorMode": "code",
+          "rawSql": "SELECT tool,\n  count(*) FILTER (WHERE severity='CRITICAL') AS \"Critical\",\n  count(*) FILTER (WHERE severity='HIGH') AS \"High\",\n  count(*) FILTER (WHERE severity='MEDIUM') AS \"Medium\",\n  count(*) FILTER (WHERE severity='LOW') AS \"Low\",\n  count(*) FILTER (WHERE severity='INFO') AS \"Info\"\nFROM finding GROUP BY tool ORDER BY tool"
+        }
+      ],
+      "options": {
+        "stacking": "normal",
+        "xField": "tool",
+        "legend": {
+          "showLegend": true
+        }
+      }
+    },
+    {
+      "type": "table",
+      "title": "Risk heatmap: category x priority",
+      "datasource": {
+        "type": "grafana-postgresql-datasource",
+        "uid": "appsec-pg"
+      },
+      "gridPos": {
+        "x": 12,
+        "y": 4,
+        "w": 12,
+        "h": 9
+      },
+      "targets": [
+        {
+          "refId": "A",
+          "datasource": {
+            "type": "grafana-postgresql-datasource",
+            "uid": "appsec-pg"
+          },
+          "format": "table",
+          "rawQuery": true,
+          "editorMode": "code",
+          "rawSql": "SELECT category,\n  count(*) FILTER (WHERE priority='P1') AS \"P1\", count(*) FILTER (WHERE priority='P2') AS \"P2\",\n  count(*) FILTER (WHERE priority='P3') AS \"P3\", count(*) FILTER (WHERE priority='P4') AS \"P4\"\nFROM finding GROUP BY category ORDER BY category"
+        }
+      ],
+      "fieldConfig": {
+        "defaults": {
+          "custom": {
+            "cellOptions": {
+              "type": "color-background"
+            }
+          },
+          "thresholds": {
+            "mode": "absolute",
+            "steps": [
+              {
+                "color": "green",
+                "value": null
+              },
+              {
+                "color": "yellow",
+                "value": 1
+              },
+              {
+                "color": "orange",
+                "value": 5
+              },
+              {
+                "color": "red",
+                "value": 20
+              }
+            ]
+          }
+        },
+        "overrides": [
+          {
+            "matcher": {
+              "id": "byName",
+              "options": "category"
+            },
+            "properties": [
+              {
+                "id": "custom.cellOptions",
+                "value": {
+                  "type": "auto"
+                }
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "type": "table",
+      "title": "SLA tracking (open findings, most urgent first)",
+      "datasource": {
+        "type": "grafana-postgresql-datasource",
+        "uid": "appsec-pg"
+      },
+      "gridPos": {
+        "x": 0,
+        "y": 13,
+        "w": 24,
+        "h": 9
+      },
+      "targets": [
+        {
+          "refId": "A",
+          "datasource": {
+            "type": "grafana-postgresql-datasource",
+            "uid": "appsec-pg"
+          },
+          "format": "table",
+          "rawQuery": true,
+          "editorMode": "code",
+          "rawSql": "SELECT priority, sla_status, due_at::date AS due, tool, title, location, line, cwe, cve\nFROM v_finding_sla WHERE status = 'open' ORDER BY priority, due_at LIMIT 100"
+        }
+      ]
+    },
+    {
+      "type": "table",
+      "title": "Dependencies: most likely to be exploited (EPSS)",
+      "datasource": {
+        "type": "grafana-postgresql-datasource",
+        "uid": "appsec-pg"
+      },
+      "gridPos": {
+        "x": 0,
+        "y": 22,
+        "w": 12,
+        "h": 9
+      },
+      "targets": [
+        {
+          "refId": "A",
+          "datasource": {
+            "type": "grafana-postgresql-datasource",
+            "uid": "appsec-pg"
+          },
+          "format": "table",
+          "rawQuery": true,
+          "editorMode": "code",
+          "rawSql": "SELECT cve, component, installed_version, fixed_version, severity,\n  round((epss*100)::numeric, 1) AS \"EPSS %\", round((epss_percentile*100)::numeric) AS percentile, kev, priority\nFROM finding WHERE category = 'dependency' ORDER BY epss DESC NULLS LAST LIMIT 20"
+        }
+      ]
+    },
+    {
+      "type": "table",
+      "title": "Same code location flagged by several tools",
+      "datasource": {
+        "type": "grafana-postgresql-datasource",
+        "uid": "appsec-pg"
+      },
+      "gridPos": {
+        "x": 12,
+        "y": 22,
+        "w": 12,
+        "h": 9
+      },
+      "targets": [
+        {
+          "refId": "A",
+          "datasource": {
+            "type": "grafana-postgresql-datasource",
+            "uid": "appsec-pg"
+          },
+          "format": "table",
+          "rawQuery": true,
+          "editorMode": "code",
+          "rawSql": "SELECT location, line, tools, tool_count FROM v_code_correlation ORDER BY tool_count DESC, location"
+        }
+      ]
+    }
+  ]
+}

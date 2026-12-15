@@ -1,0 +1,14 @@
+apiVersion: 1
+datasources:
+  - name: AppSec PostgreSQL
+    uid: appsec-pg
+    type: grafana-postgresql-datasource
+    url: postgres:5432
+    user: grafana_reader
+    jsonData:
+      database: appsec
+      sslmode: disable
+      postgresVersion: 1600
+    secureJsonData:
+      password: ${GRAFANA_DB_PASSWORD}
+    isDefault: true

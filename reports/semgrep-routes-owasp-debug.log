@@ -1,0 +1,403 @@
+[08.12][DEBUG](default): Core_scan.scan_exn { Core_scan_config.rule_source = Rule_files (/tmp/tmptqzt3u1p.json);
+  target_source = (Core_scan_config.Target_file /tmp/tmp_kxg6025);
+  output_format = (Core_scan_config.Json true); report_time = false;
+  matching_explanations = false; strict = false; respect_rule_paths = true;
+  file_match_hook = None; timeout = 5.; timeout_threshold = 3;
+  max_memory_mb = 0; max_match_per_file = 10000;
+  num_jobs = (Core_scan_config.Default 14); filter_irrelevant_rules = true;
+  telemetry = None; symbol_analysis = false; fips_mode = false;
+  use_parmap = false;
+  par_conf =
+  (Parallelism_config.Eio_executor
+     { Parallelism_config.env = <opaque>; base = <opaque> })
+  }
+[08.12][DEBUG](default): core scan: 97 valid rules, 0 invalid rules
+[08.12][DEBUG](default): read targets from file: /tmp/tmp_kxg6025
+[13.25][DEBUG](default): Mapping 97 elements across 14 domains (97 chunks of <= 1)
+[15.01][INFO]: scan: processing 189 files (skipping 0), with 97 rules (skipping 0 )
+[15.03][DEBUG](default): Mapping 189 elements across 14 domains (189 chunks of <= 1)
+[15.03][DEBUG](default): Core_scan analyzing targets/juice-shop/routes/appConfiguration.ts
+[15.03][DEBUG](default): Core_scan analyzing targets/juice-shop/routes/payment.ts
+[15.03][DEBUG](default): Core_scan analyzing targets/juice-shop/routes/repeatNotification.ts
+[15.03][DEBUG](default): Core_scan analyzing targets/juice-shop/routes/updateProductReviews.ts
+[15.03][DEBUG](default): Core_scan analyzing targets/juice-shop/routes/tags.ts
+[15.03][DEBUG](default): Core_scan analyzing targets/juice-shop/routes/search.ts
+[15.03][DEBUG](default): Core_scan analyzing targets/juice-shop/routes/updateUserProfile.ts
+[15.03][DEBUG](default): Core_scan analyzing targets/juice-shop/routes/deluxe.ts
+[15.03][DEBUG](default): Core_scan analyzing targets/juice-shop/routes/dataErasure.ts
+[15.03][DEBUG](default): Core_scan analyzing targets/juice-shop/routes/order.ts
+[15.03][DEBUG](default): Core_scan analyzing targets/juice-shop/routes/keyServer.ts
+[15.03][DEBUG](default): Core_scan analyzing targets/juice-shop/routes/basket.ts
+[15.03][DEBUG](default): Core_scan analyzing targets/juice-shop/routes/wallet.ts
+[15.03][DEBUG](default): Core_scan analyzing targets/juice-shop/routes/vulnCodeSnippet.ts
+[15.05][DEBUG](default): Core_scan analyzing targets/juice-shop/routes/passkey.ts
+[15.05][DEBUG](default): Core_scan analyzing targets/juice-shop/routes/chat.ts
+[15.05][DEBUG](default): Core_scan analyzing targets/juice-shop/routes/coupon.ts
+[15.05][DEBUG](default): Core_scan analyzing targets/juice-shop/routes/userProfile.ts
+[15.05][DEBUG](default): Core_scan analyzing targets/juice-shop/routes/premiumReward.ts
+[15.05][DEBUG](default): Core_scan analyzing targets/juice-shop/routes/b2bOrder.ts
+[15.05][DEBUG](default): Core_scan analyzing targets/juice-shop/routes/2fa.ts
+[15.05][DEBUG](default): Core_scan analyzing targets/juice-shop/routes/trackOrder.ts
+[15.05][DEBUG](default): Core_scan analyzing targets/juice-shop/routes/changePassword.ts
+[15.05][DEBUG](default): Core_scan analyzing targets/juice-shop/routes/dataExport.ts
+[15.05][DEBUG](default): Core_scan analyzing targets/juice-shop/routes/nftMint.ts
+[15.05][DEBUG](default): Core_scan analyzing targets/juice-shop/routes/redirect.ts
+[15.05][DEBUG](default): Core_scan analyzing targets/juice-shop/routes/orderHistory.ts
+[15.05][DEBUG](default): Core_scan analyzing targets/juice-shop/routes/createProductReviews.ts
+[15.06][DEBUG](default): Core_scan analyzing targets/juice-shop/routes/profileImageUrlUpload.ts
+[15.06][DEBUG](default): Core_scan analyzing targets/juice-shop/routes/web3Wallet.ts
+[15.06][DEBUG](default): Core_scan analyzing targets/juice-shop/routes/saveLoginIp.ts
+[15.06][DEBUG](default): Core_scan analyzing targets/juice-shop/routes/captcha.ts
+[15.06][DEBUG](default): Core_scan analyzing targets/juice-shop/routes/logfileServer.ts
+[15.06][DEBUG](default): Core_scan analyzing targets/juice-shop/routes/basketItems.ts
+[15.06][DEBUG](default): Core_scan analyzing targets/juice-shop/routes/recycles.ts
+[15.06][DEBUG](default): Core_scan analyzing targets/juice-shop/routes/restoreProgress.ts
+[15.06][DEBUG](default): Core_scan analyzing targets/juice-shop/routes/fileServer.ts
+[15.06][DEBUG](default): Core_scan analyzing targets/juice-shop/routes/login.ts
+[15.06][DEBUG](default): Core_scan analyzing targets/juice-shop/routes/appVersion.ts
+[15.07][DEBUG](default): Core_scan analyzing targets/juice-shop/routes/fileUpload.ts
+[15.07][DEBUG](default): Core_scan analyzing targets/juice-shop/routes/vulnCodeFixes.ts
+[15.07][DEBUG](default): Core_scan analyzing targets/juice-shop/routes/securityQuestion.ts
+[15.08][DEBUG](default): Core_scan analyzing targets/juice-shop/routes/memory.ts
+[15.08][DEBUG](default): Core_scan analyzing targets/juice-shop/routes/showProductReviews.ts
+[15.08][DEBUG](default): Core_scan analyzing targets/juice-shop/routes/videoHandler.ts
+[15.08][DEBUG](default): Core_scan analyzing targets/juice-shop/routes/currentUser.ts
+[15.08][DEBUG](default): Core_scan analyzing targets/juice-shop/routes/checkKeys.ts
+[15.08][DEBUG](default): Core_scan analyzing targets/juice-shop/routes/likeProductReviews.ts
+[15.08][DEBUG](default): Core_scan analyzing targets/juice-shop/routes/easterEgg.ts
+[15.08][DEBUG](default): Core_scan analyzing targets/juice-shop/routes/metrics.ts
+[15.08][DEBUG](default): Core_scan analyzing targets/juice-shop/routes/profileImageFileUpload.ts
+[15.08][DEBUG](default): Core_scan analyzing targets/juice-shop/routes/imageCaptcha.ts
+[15.08][DEBUG](default): Core_scan analyzing targets/juice-shop/routes/delivery.ts
+[15.08][DEBUG](default): Core_scan analyzing targets/juice-shop/routes/address.ts
+[15.08][DEBUG](default): Core_scan analyzing targets/juice-shop/routes/quarantineServer.ts
+[15.08][DEBUG](default): Core_scan analyzing targets/juice-shop/routes/continueCode.ts
+[15.09][DEBUG](default): Core_scan analyzing targets/juice-shop/routes/languages.ts
+[15.09][DEBUG](default): Core_scan analyzing targets/juice-shop/routes/verify.ts
+[15.09][DEBUG](default): Core_scan analyzing targets/juice-shop/routes/angular.ts
+[15.09][DEBUG](default): Core_scan analyzing targets/juice-shop/routes/privacyPolicyProof.ts
+[15.09][DEBUG](default): Core_scan analyzing targets/juice-shop/routes/countryMapping.ts
+[15.09][DEBUG](default): Core_scan analyzing targets/juice-shop/routes/resetPassword.ts
+[15.09][DEBUG](default): Core_scan analyzing targets/juice-shop/routes/authenticatedUsers.ts
+[15.09][DEBUG](default): Core_scan analyzing targets/juice-shop/routes/payment.ts
+[15.09][DEBUG](default): Core_scan analyzing targets/juice-shop/routes/updateProductReviews.ts
+[15.09][DEBUG](default): Core_scan analyzing targets/juice-shop/routes/tags.ts
+[15.09][DEBUG](default): Core_scan analyzing targets/juice-shop/routes/appConfiguration.ts
+[15.09][DEBUG](default): Core_scan analyzing targets/juice-shop/routes/repeatNotification.ts
+[15.09][DEBUG](default): Core_scan analyzing targets/juice-shop/routes/search.ts
+[15.09][DEBUG](default): Core_scan analyzing targets/juice-shop/routes/deluxe.ts
+[15.09][DEBUG](default): Core_scan analyzing targets/juice-shop/routes/keyServer.ts
+[15.10][DEBUG](default): Core_scan analyzing targets/juice-shop/routes/order.ts
+[15.10][DEBUG](default): Core_scan analyzing targets/juice-shop/routes/dataErasure.ts
+[15.10][DEBUG](default): Core_scan analyzing targets/juice-shop/routes/updateUserProfile.ts
+[15.10][DEBUG](default): Core_scan analyzing targets/juice-shop/routes/wallet.ts
+[15.10][DEBUG](default): Core_scan analyzing targets/juice-shop/routes/vulnCodeSnippet.ts
+[15.10][DEBUG](default): Core_scan analyzing targets/juice-shop/routes/basket.ts
+[15.10][DEBUG](default): Core_scan analyzing targets/juice-shop/routes/chat.ts
+[15.10][DEBUG](default): Core_scan analyzing targets/juice-shop/routes/passkey.ts
+[15.10][DEBUG](default): Core_scan analyzing targets/juice-shop/routes/premiumReward.ts
+[15.10][DEBUG](default): Core_scan analyzing targets/juice-shop/routes/coupon.ts
+[15.10][DEBUG](default): Core_scan analyzing targets/juice-shop/routes/userProfile.ts
+[15.10][DEBUG](default): Core_scan analyzing targets/juice-shop/routes/b2bOrder.ts
+[15.10][DEBUG](default): Core_scan analyzing targets/juice-shop/routes/2fa.ts
+[15.10][DEBUG](default): Core_scan analyzing targets/juice-shop/routes/trackOrder.ts
+[15.10][DEBUG](default): Core_scan analyzing targets/juice-shop/routes/dataExport.ts
+[15.10][DEBUG](default): Core_scan analyzing targets/juice-shop/routes/changePassword.ts
+[15.10][DEBUG](default): Core_scan analyzing targets/juice-shop/routes/nftMint.ts
+[15.10][DEBUG](default): Core_scan analyzing targets/juice-shop/routes/redirect.ts
+[15.11][DEBUG](default): Core_scan analyzing targets/juice-shop/routes/orderHistory.ts
+[15.11][DEBUG](default): Core_scan analyzing targets/juice-shop/routes/createProductReviews.ts
+[15.11][DEBUG](default): Core_scan analyzing targets/juice-shop/routes/profileImageUrlUpload.ts
+[15.11][DEBUG](default): Core_scan analyzing targets/juice-shop/routes/web3Wallet.ts
+[15.11][DEBUG](default): Core_scan analyzing targets/juice-shop/routes/saveLoginIp.ts
+[15.11][DEBUG](default): Core_scan analyzing targets/juice-shop/routes/captcha.ts
+[15.11][DEBUG](default): Core_scan analyzing targets/juice-shop/routes/logfileServer.ts
+[15.11][DEBUG](default): Core_scan analyzing targets/juice-shop/routes/basketItems.ts
+[15.11][DEBUG](default): Core_scan analyzing targets/juice-shop/routes/recycles.ts
+[15.11][DEBUG](default): Core_scan analyzing targets/juice-shop/routes/restoreProgress.ts
+[15.11][DEBUG](default): Core_scan analyzing targets/juice-shop/routes/fileServer.ts
+[15.11][DEBUG](default): Core_scan analyzing targets/juice-shop/routes/login.ts
+[15.11][DEBUG](default): Core_scan analyzing targets/juice-shop/routes/appVersion.ts
+[15.11][DEBUG](default): Core_scan analyzing targets/juice-shop/routes/fileUpload.ts
+[15.11][DEBUG](default): Core_scan analyzing targets/juice-shop/routes/vulnCodeFixes.ts
+[15.11][DEBUG](default): Core_scan analyzing targets/juice-shop/routes/securityQuestion.ts
+[15.11][DEBUG](default): Core_scan analyzing targets/juice-shop/routes/memory.ts
+[15.11][DEBUG](default): Core_scan analyzing targets/juice-shop/routes/showProductReviews.ts
+[15.12][DEBUG](default): Core_scan analyzing targets/juice-shop/routes/currentUser.ts
+[15.12][DEBUG](default): Core_scan analyzing targets/juice-shop/routes/videoHandler.ts
+[15.12][DEBUG](default): Core_scan analyzing targets/juice-shop/routes/checkKeys.ts
+[15.12][DEBUG](default): Core_scan analyzing targets/juice-shop/routes/likeProductReviews.ts
+[15.12][DEBUG](default): Core_scan analyzing targets/juice-shop/routes/easterEgg.ts
+[15.12][DEBUG](default): Core_scan analyzing targets/juice-shop/routes/metrics.ts
+[15.12][DEBUG](default): Core_scan analyzing targets/juice-shop/routes/profileImageFileUpload.ts
+[15.12][DEBUG](default): Core_scan analyzing targets/juice-shop/routes/imageCaptcha.ts
+[15.12][DEBUG](default): Core_scan analyzing targets/juice-shop/routes/delivery.ts
+[15.12][DEBUG](default): Core_scan analyzing targets/juice-shop/routes/address.ts
+[15.12][DEBUG](default): Core_scan analyzing targets/juice-shop/routes/quarantineServer.ts
+[15.12][DEBUG](default): Core_scan analyzing targets/juice-shop/routes/continueCode.ts
+[15.13][DEBUG](default): Core_scan analyzing targets/juice-shop/routes/languages.ts
+[15.13][DEBUG](default): Core_scan analyzing targets/juice-shop/routes/verify.ts
+[15.13][DEBUG](default): Core_scan analyzing targets/juice-shop/routes/angular.ts
+[15.13][DEBUG](default): Core_scan analyzing targets/juice-shop/routes/privacyPolicyProof.ts
+[15.13][DEBUG](default): Core_scan analyzing targets/juice-shop/routes/countryMapping.ts
+[15.13][DEBUG](default): Core_scan analyzing targets/juice-shop/routes/resetPassword.ts
+[15.13][DEBUG](default): Core_scan analyzing targets/juice-shop/routes/authenticatedUsers.ts
+[15.13][DEBUG](default): Core_scan analyzing targets/juice-shop/routes/payment.ts
+[15.13][DEBUG](default): Core_scan analyzing targets/juice-shop/routes/updateProductReviews.ts
+[15.13][DEBUG](default): Core_scan analyzing targets/juice-shop/routes/tags.ts
+[15.13][DEBUG](default): Core_scan analyzing targets/juice-shop/routes/appConfiguration.ts
+[15.13][DEBUG](default): Core_scan analyzing targets/juice-shop/routes/repeatNotification.ts
+[15.13][DEBUG](default): Core_scan analyzing targets/juice-shop/routes/search.ts
+[15.13][DEBUG](default): Core_scan analyzing targets/juice-shop/routes/deluxe.ts
+[15.13][DEBUG](default): Core_scan analyzing targets/juice-shop/routes/keyServer.ts
+[15.13][DEBUG](default): Core_scan analyzing targets/juice-shop/routes/order.ts
+[15.13][DEBUG](default): Core_scan analyzing targets/juice-shop/routes/dataErasure.ts
+[15.13][DEBUG](default): Core_scan analyzing targets/juice-shop/routes/updateUserProfile.ts
+[15.13][DEBUG](default): Core_scan analyzing targets/juice-shop/routes/wallet.ts
+[15.14][DEBUG](default): Core_scan analyzing targets/juice-shop/routes/vulnCodeSnippet.ts
+[15.14][DEBUG](default): Parsing (and naming) targets/juice-shop/routes/updateProductReviews.ts (with lang TypeScript)
+[15.14][DEBUG](default): Core_scan analyzing targets/juice-shop/routes/basket.ts
+[15.14][DEBUG](default): Core_scan analyzing targets/juice-shop/routes/chat.ts
+[15.14][DEBUG](default): Parsing (and naming) targets/juice-shop/routes/payment.ts (with lang TypeScript)
+[15.14][DEBUG](default): Parsing (and naming) targets/juice-shop/routes/repeatNotification.ts (with lang TypeScript)
+[15.14][DEBUG](default): Core_scan analyzing targets/juice-shop/routes/passkey.ts
+[15.14][DEBUG](default): Parsing (and naming) targets/juice-shop/routes/search.ts (with lang TypeScript)
+[15.14][DEBUG](default): Parsing (and naming) targets/juice-shop/routes/deluxe.ts (with lang TypeScript)
+[15.14][DEBUG](default): Parsing (and naming) targets/juice-shop/routes/keyServer.ts (with lang TypeScript)
+[15.14][DEBUG](default): Parsing (and naming) targets/juice-shop/routes/wallet.ts (with lang TypeScript)
+[15.14][DEBUG](default): Parsing (and naming) targets/juice-shop/routes/updateUserProfile.ts (with lang TypeScript)
+[15.15][DEBUG](default): Parsing (and naming) targets/juice-shop/routes/vulnCodeSnippet.ts (with lang TypeScript)
+[15.15][DEBUG](default): Parsing (and naming) targets/juice-shop/routes/order.ts (with lang TypeScript)
+[15.15][DEBUG](default): Parsing (and naming) targets/juice-shop/routes/dataErasure.ts (with lang TypeScript)
+[15.15][DEBUG](default): Parsing (and naming) targets/juice-shop/routes/basket.ts (with lang TypeScript)
+[15.15][DEBUG](default): Parsing (and naming) targets/juice-shop/routes/chat.ts (with lang TypeScript)
+[15.15][DEBUG](default): Parsing (and naming) targets/juice-shop/routes/passkey.ts (with lang TypeScript)
+[15.20][DEBUG](default): Core_scan analyzing targets/juice-shop/routes/coupon.ts
+[15.20][DEBUG](default): Core_scan analyzing targets/juice-shop/routes/premiumReward.ts
+[15.20][DEBUG](default): Core_scan analyzing targets/juice-shop/routes/userProfile.ts
+[15.20][DEBUG](default): Core_scan analyzing targets/juice-shop/routes/b2bOrder.ts
+[15.20][DEBUG](default): Core_scan analyzing targets/juice-shop/routes/2fa.ts
+[15.20][DEBUG](default): Core_scan analyzing targets/juice-shop/routes/trackOrder.ts
+[15.21][DEBUG](default): Core_scan analyzing targets/juice-shop/routes/dataExport.ts
+[15.21][DEBUG](default): Parsing (and naming) targets/juice-shop/routes/coupon.ts (with lang TypeScript)
+[15.21][DEBUG](default): Parsing (and naming) targets/juice-shop/routes/b2bOrder.ts (with lang TypeScript)
+[15.21][DEBUG](default): Parsing (and naming) targets/juice-shop/routes/userProfile.ts (with lang TypeScript)
+[15.21][DEBUG](default): Parsing (and naming) targets/juice-shop/routes/trackOrder.ts (with lang TypeScript)
+[15.21][DEBUG](default): Core_scan analyzing targets/juice-shop/routes/changePassword.ts
+[15.21][DEBUG](default): Parsing (and naming) targets/juice-shop/routes/2fa.ts (with lang TypeScript)
+[15.21][DEBUG](default): Parsing (and naming) targets/juice-shop/routes/dataExport.ts (with lang TypeScript)
+[15.21][DEBUG](default): Core_scan analyzing targets/juice-shop/routes/nftMint.ts
+[15.22][DEBUG](default): Parsing (and naming) targets/juice-shop/routes/nftMint.ts (with lang TypeScript)
+[15.22][DEBUG](default): Parsing (and naming) targets/juice-shop/routes/changePassword.ts (with lang TypeScript)
+[15.23][DEBUG](default): Core_scan analyzing targets/juice-shop/routes/redirect.ts
+[15.23][DEBUG](default): Parsing (and naming) targets/juice-shop/routes/redirect.ts (with lang TypeScript)
+[15.24][DEBUG](default): Core_scan analyzing targets/juice-shop/routes/orderHistory.ts
+[15.24][DEBUG](default): Core_scan analyzing targets/juice-shop/routes/createProductReviews.ts
+[15.24][DEBUG](default): Core_scan analyzing targets/juice-shop/routes/profileImageUrlUpload.ts
+[15.25][DEBUG](default): Core_scan analyzing targets/juice-shop/routes/web3Wallet.ts
+[15.25][DEBUG](default): Parsing (and naming) targets/juice-shop/routes/orderHistory.ts (with lang TypeScript)
+[15.25][DEBUG](default): Parsing (and naming) targets/juice-shop/routes/createProductReviews.ts (with lang TypeScript)
+[15.25][DEBUG](default): Core_scan analyzing targets/juice-shop/routes/saveLoginIp.ts
+[15.25][DEBUG](default): Parsing (and naming) targets/juice-shop/routes/profileImageUrlUpload.ts (with lang TypeScript)
+[15.25][DEBUG](default): Parsing (and naming) targets/juice-shop/routes/web3Wallet.ts (with lang TypeScript)
+[15.26][DEBUG](default): Parsing (and naming) targets/juice-shop/routes/saveLoginIp.ts (with lang TypeScript)
+[15.27][DEBUG](default): Core_scan analyzing targets/juice-shop/routes/captcha.ts
+[15.27][DEBUG](default): Core_scan analyzing targets/juice-shop/routes/logfileServer.ts
+[15.28][DEBUG](default): Core_scan analyzing targets/juice-shop/routes/basketItems.ts
+[15.28][DEBUG](default): Parsing (and naming) targets/juice-shop/routes/logfileServer.ts (with lang TypeScript)
+[15.28][DEBUG](default): Parsing (and naming) targets/juice-shop/routes/captcha.ts (with lang TypeScript)
+[15.28][DEBUG](default): Core_scan analyzing targets/juice-shop/routes/recycles.ts
+[15.28][DEBUG](default): Core_scan analyzing targets/juice-shop/routes/restoreProgress.ts
+[15.28][DEBUG](default): Core_scan analyzing targets/juice-shop/routes/fileServer.ts
+[15.29][DEBUG](default): Parsing (and naming) targets/juice-shop/routes/basketItems.ts (with lang TypeScript)
+[15.29][DEBUG](default): Parsing (and naming) targets/juice-shop/routes/recycles.ts (with lang TypeScript)
+[15.29][DEBUG](default): Core_scan analyzing targets/juice-shop/routes/login.ts
+[15.30][DEBUG](default): Parsing (and naming) targets/juice-shop/routes/fileServer.ts (with lang TypeScript)
+[15.30][DEBUG](default): Core_scan analyzing targets/juice-shop/routes/appVersion.ts
+[15.30][DEBUG](default): Parsing (and naming) targets/juice-shop/routes/restoreProgress.ts (with lang TypeScript)
+[15.30][DEBUG](default): Core_scan analyzing targets/juice-shop/routes/fileUpload.ts
+[15.30][DEBUG](default): Core_scan analyzing targets/juice-shop/routes/vulnCodeFixes.ts
+[15.30][DEBUG](default): Core_scan analyzing targets/juice-shop/routes/securityQuestion.ts
+[15.31][DEBUG](default): Parsing (and naming) targets/juice-shop/routes/login.ts (with lang TypeScript)
+[15.31][DEBUG](default): Core_scan analyzing targets/juice-shop/routes/memory.ts
+[15.31][DEBUG](default): Parsing (and naming) targets/juice-shop/routes/vulnCodeFixes.ts (with lang TypeScript)
+[15.31][DEBUG](default): Parsing (and naming) targets/juice-shop/routes/fileUpload.ts (with lang TypeScript)
+[15.31][DEBUG](default): Parsing (and naming) targets/juice-shop/routes/securityQuestion.ts (with lang TypeScript)
+[15.31][DEBUG](default): Parsing (and naming) targets/juice-shop/routes/memory.ts (with lang TypeScript)
+[15.32][DEBUG](default): Core_scan analyzing targets/juice-shop/routes/showProductReviews.ts
+[15.32][DEBUG](default): Core_scan analyzing targets/juice-shop/routes/videoHandler.ts
+[15.32][DEBUG](default): Parsing (and naming) targets/juice-shop/routes/showProductReviews.ts (with lang TypeScript)
+[15.32][DEBUG](default): Core_scan analyzing targets/juice-shop/routes/currentUser.ts
+[15.33][DEBUG](default): Parsing (and naming) targets/juice-shop/routes/videoHandler.ts (with lang TypeScript)
+[15.34][DEBUG](default): Parsing (and naming) targets/juice-shop/routes/currentUser.ts (with lang TypeScript)
+[15.34][DEBUG](default): Core_scan analyzing targets/juice-shop/routes/checkKeys.ts
+[15.34][DEBUG](default): Core_scan analyzing targets/juice-shop/routes/likeProductReviews.ts
+[15.34][DEBUG](default): Parsing (and naming) targets/juice-shop/routes/checkKeys.ts (with lang TypeScript)
+[15.35][DEBUG](default): Core_scan analyzing targets/juice-shop/routes/easterEgg.ts
+[15.35][DEBUG](default): Parsing (and naming) targets/juice-shop/routes/likeProductReviews.ts (with lang TypeScript)
+[15.35][DEBUG](default): Core_scan analyzing targets/juice-shop/routes/metrics.ts
+[15.35][DEBUG](default): Core_scan analyzing targets/juice-shop/routes/profileImageFileUpload.ts
+[15.35][DEBUG](default): Core_scan analyzing targets/juice-shop/routes/imageCaptcha.ts
+[15.35][DEBUG](default): Core_scan analyzing targets/juice-shop/routes/delivery.ts
+[15.36][DEBUG](default): Core_scan analyzing targets/juice-shop/routes/address.ts
+[15.36][DEBUG](default): Parsing (and naming) targets/juice-shop/routes/imageCaptcha.ts (with lang TypeScript)
+[15.36][DEBUG](default): Parsing (and naming) targets/juice-shop/routes/metrics.ts (with lang TypeScript)
+[15.36][DEBUG](default): Parsing (and naming) targets/juice-shop/routes/profileImageFileUpload.ts (with lang TypeScript)
+[15.36][DEBUG](default): Parsing (and naming) targets/juice-shop/routes/delivery.ts (with lang TypeScript)
+[15.36][DEBUG](default): Parsing (and naming) targets/juice-shop/routes/address.ts (with lang TypeScript)
+[15.38][DEBUG](default): Core_scan analyzing targets/juice-shop/routes/quarantineServer.ts
+[15.38][DEBUG](default): Core_scan analyzing targets/juice-shop/routes/continueCode.ts
+[15.38][DEBUG](default): Parsing (and naming) targets/juice-shop/routes/quarantineServer.ts (with lang TypeScript)
+[15.38][DEBUG](default): Core_scan analyzing targets/juice-shop/routes/languages.ts
+[15.38][DEBUG](default): Core_scan analyzing targets/juice-shop/routes/verify.ts
+[15.39][DEBUG](default): Core_scan analyzing targets/juice-shop/routes/angular.ts
+[15.40][DEBUG](default): Core_scan analyzing targets/juice-shop/routes/privacyPolicyProof.ts
+[15.40][DEBUG](default): Core_scan analyzing targets/juice-shop/routes/countryMapping.ts
+[15.40][DEBUG](default): Core_scan analyzing targets/juice-shop/routes/resetPassword.ts
+[15.40][DEBUG](default): Core_scan analyzing targets/juice-shop/routes/authenticatedUsers.ts
+[15.41][DEBUG](default): Parsing (and naming) targets/juice-shop/routes/verify.ts (with lang TypeScript)
+[15.42][DEBUG](default): Parsing (and naming) targets/juice-shop/routes/resetPassword.ts (with lang TypeScript)
+[19.00][DEBUG](default): scan: found 15 matches, 0 errors (scanned 189 targets, skipped 0)
+[20.74][DEBUG](default): size of returned JSON string: 43137
+--- semgrep-core stderr ---
+<semgrep-core stderr not captured, should be printed above>
+--- end semgrep-core stderr ---
+match_key = ('', PosixPath('targets/juice-shop/routes/fileServer.ts'), 'javascript.express.security.audit.express-res-sendfile.express-res-sendfile') match_id = 83ba8f3d67c7f6af2907394eeb8d1f8fd33d7f02e7633f31b703da810841da14a9680c9e1be8677cdfa18ce695080a9fb0d3c7c2bbe0701c1567f9d21a9448c5_0
+match_key = ("$APP.sendFileOD(..., function $FUNC(file, res) {...}) $APP.sendFileOD(..., function $FUNC(file, res, $NEXT) {...}) sendFileOD ^(get|post|put|head|delete|options)$ function ... (file, res) {...} function ... (file, res, $NEXT) {...} file.body file.cookies file.headers file.params file.query string ^(string|String) function ... (...,file: string, ...) {...}\n ({ file }: Request,res: Response) => {...}\n ({ file }: Request,res: Response, $NEXT: NextFunction) =>\n{...}\n body cookies headers params query sendFile ^(sendfile|sendFile)$ path.resolve('ftp/'file) res.sendFile(path.resolve('ftp/'file),$OPTIONS) res.sendFile(path.resolve('ftp/'file),...)", PosixPath('targets/juice-shop/routes/fileServer.ts'), 'javascript.express.security.audit.express-res-sendfile.express-res-sendfile') match_id = 9c462377b4a3fe8f827217c2f979865d2dc812e98ba064448fd601b95942c8fdce796bacbe92be81e82e1b6076e0499a512552af8725a9af8fc839f946e422bc_0
+match_key = ("$APP.sendFileOD(..., function $FUNC(file, res) {...}) $APP.sendFileOD(..., function $FUNC(file, res, $NEXT) {...}) sendFileOD ^(get|post|put|head|delete|options)$ function ... (file, res) {...} function ... (file, res, $NEXT) {...} file.body file.cookies file.headers file.params file.query string ^(string|String) function ... (...,file: string, ...) {...}\n ({ file }: Request,res: Response) => {...}\n ({ file }: Request,res: Response, $NEXT: NextFunction) =>\n{...}\n body cookies headers params query sendFile ^(sendfile|sendFile)$ path.resolve('ftp/'file) res.sendFile(path.resolve('ftp/'file),$OPTIONS) res.sendFile(path.resolve('ftp/'file),...)", PosixPath('targets/juice-shop/routes/fileServer.ts'), 'javascript.express.security.audit.express-res-sendfile.express-res-sendfile') match_id = 9c462377b4a3fe8f827217c2f979865d2dc812e98ba064448fd601b95942c8fdce796bacbe92be81e82e1b6076e0499a512552af8725a9af8fc839f946e422bc_0
+match_key = ("$APP.sendFileOD(..., function $FUNC(file, res) {...}) $APP.sendFileOD(..., function $FUNC(file, res, $NEXT) {...}) sendFileOD ^(get|post|put|head|delete|options)$ function ... (file, res) {...} function ... (file, res, $NEXT) {...} file.body file.cookies file.headers file.params file.query string ^(string|String) function ... (...,file: string, ...) {...}\n ({ file }: Request,res: Response) => {...}\n ({ file }: Request,res: Response, $NEXT: NextFunction) =>\n{...}\n body cookies headers params query sendFile ^(sendfile|sendFile)$ path.resolve('ftp/'file) res.sendFile(path.resolve('ftp/'file),$OPTIONS) res.sendFile(path.resolve('ftp/'file),...)", PosixPath('targets/juice-shop/routes/fileServer.ts'), 'javascript.express.security.audit.express-res-sendfile.express-res-sendfile') match_id = 9c462377b4a3fe8f827217c2f979865d2dc812e98ba064448fd601b95942c8fdce796bacbe92be81e82e1b6076e0499a512552af8725a9af8fc839f946e422bc_0
+match_key = ('', PosixPath('targets/juice-shop/routes/keyServer.ts'), 'javascript.express.security.audit.express-res-sendfile.express-res-sendfile') match_id = 9182f8e2a68eda500a7718bbd805c567c012bc934cded96b848579b9cd3fed921319468f6cc960f8d8c186b5bcd50749f91a725e975149c21bddb4988b2c0d60_0
+match_key = ("$APP.sendFileOD(..., function $FUNC(params, res) {...}) $APP.sendFileOD(..., function $FUNC(params, res, next) {...}) sendFileOD ^(get|post|put|head|delete|options)$ function ... (params, res) {...} function ... (params, res, next) {...} params.body params.cookies params.headers params.params params.query $TYPE ^(string|String) function ... (...,params: $TYPE, ...) {...}\n ({ params }: Request,res: Response) => {...}\n ({ params }: Request,res: Response, next: NextFunction) =>\n{...}\n body cookies headers params query sendFile ^(sendfile|sendFile)$ path.resolve('encryptionkeys/'file) res.sendFile(path.resolve('encryptionkeys/'file),$OPTIONS) res.sendFile(path.resolve('encryptionkeys/'file),...)", PosixPath('targets/juice-shop/routes/keyServer.ts'), 'javascript.express.security.audit.express-res-sendfile.express-res-sendfile') match_id = 2f5db66fd198527cfc35883f8c2f12c7bc308ed0f993cd8b7bb87d3368d5b64731fc01a3f375f09b01dbb2af861f071eef0953e25af7a42588908efe9eef0b5e_0
+match_key = ("$APP.sendFileOD(..., function $FUNC(params, res) {...}) $APP.sendFileOD(..., function $FUNC(params, res, next) {...}) sendFileOD ^(get|post|put|head|delete|options)$ function ... (params, res) {...} function ... (params, res, next) {...} params.body params.cookies params.headers params.params params.query $TYPE ^(string|String) function ... (...,params: $TYPE, ...) {...}\n ({ params }: Request,res: Response) => {...}\n ({ params }: Request,res: Response, next: NextFunction) =>\n{...}\n body cookies headers params query sendFile ^(sendfile|sendFile)$ path.resolve('encryptionkeys/'file) res.sendFile(path.resolve('encryptionkeys/'file),$OPTIONS) res.sendFile(path.resolve('encryptionkeys/'file),...)", PosixPath('targets/juice-shop/routes/keyServer.ts'), 'javascript.express.security.audit.express-res-sendfile.express-res-sendfile') match_id = 2f5db66fd198527cfc35883f8c2f12c7bc308ed0f993cd8b7bb87d3368d5b64731fc01a3f375f09b01dbb2af861f071eef0953e25af7a42588908efe9eef0b5e_0
+match_key = ("$APP.sendFileOD(..., function $FUNC(params, res) {...}) $APP.sendFileOD(..., function $FUNC(params, res, next) {...}) sendFileOD ^(get|post|put|head|delete|options)$ function ... (params, res) {...} function ... (params, res, next) {...} params.body params.cookies params.headers params.params params.query $TYPE ^(string|String) function ... (...,params: $TYPE, ...) {...}\n ({ params }: Request,res: Response) => {...}\n ({ params }: Request,res: Response, next: NextFunction) =>\n{...}\n body cookies headers params query sendFile ^(sendfile|sendFile)$ path.resolve('encryptionkeys/'file) res.sendFile(path.resolve('encryptionkeys/'file),$OPTIONS) res.sendFile(path.resolve('encryptionkeys/'file),...)", PosixPath('targets/juice-shop/routes/keyServer.ts'), 'javascript.express.security.audit.express-res-sendfile.express-res-sendfile') match_id = 2f5db66fd198527cfc35883f8c2f12c7bc308ed0f993cd8b7bb87d3368d5b64731fc01a3f375f09b01dbb2af861f071eef0953e25af7a42588908efe9eef0b5e_0
+match_key = ('', PosixPath('targets/juice-shop/routes/logfileServer.ts'), 'javascript.express.security.audit.express-res-sendfile.express-res-sendfile') match_id = d8f534f0024c84155a09d057d3302a1b3a7c6d3cb872e91ee95b0cbea6dea357cdb856581eeaefbfd62bf20b0652fc8c8db44af0aaefc7c3534d183ab1d29f1c_0
+match_key = ("$APP.sendFileOD(..., function $FUNC(params, res) {...}) $APP.sendFileOD(..., function $FUNC(params, res, next) {...}) sendFileOD ^(get|post|put|head|delete|options)$ function ... (params, res) {...} function ... (params, res, next) {...} params.body params.cookies params.headers params.params params.query $TYPE ^(string|String) function ... (...,params: $TYPE, ...) {...}\n ({ params }: Request,res: Response) => {...}\n ({ params }: Request,res: Response, next: NextFunction) =>\n{...}\n body cookies headers params query sendFile ^(sendfile|sendFile)$ path.resolve('logs/'file) res.sendFile(path.resolve('logs/'file),$OPTIONS) res.sendFile(path.resolve('logs/'file),...)", PosixPath('targets/juice-shop/routes/logfileServer.ts'), 'javascript.express.security.audit.express-res-sendfile.express-res-sendfile') match_id = 7d6081ed236222986bd927b8e7ad231bcad099e04899fed18565caf8c096df0a25450fa52b0cc2960190eec06f450c3884b934cc1acd79e50629607512e3b8d9_0
+match_key = ("$APP.sendFileOD(..., function $FUNC(params, res) {...}) $APP.sendFileOD(..., function $FUNC(params, res, next) {...}) sendFileOD ^(get|post|put|head|delete|options)$ function ... (params, res) {...} function ... (params, res, next) {...} params.body params.cookies params.headers params.params params.query $TYPE ^(string|String) function ... (...,params: $TYPE, ...) {...}\n ({ params }: Request,res: Response) => {...}\n ({ params }: Request,res: Response, next: NextFunction) =>\n{...}\n body cookies headers params query sendFile ^(sendfile|sendFile)$ path.resolve('logs/'file) res.sendFile(path.resolve('logs/'file),$OPTIONS) res.sendFile(path.resolve('logs/'file),...)", PosixPath('targets/juice-shop/routes/logfileServer.ts'), 'javascript.express.security.audit.express-res-sendfile.express-res-sendfile') match_id = 7d6081ed236222986bd927b8e7ad231bcad099e04899fed18565caf8c096df0a25450fa52b0cc2960190eec06f450c3884b934cc1acd79e50629607512e3b8d9_0
+match_key = ("$APP.sendFileOD(..., function $FUNC(params, res) {...}) $APP.sendFileOD(..., function $FUNC(params, res, next) {...}) sendFileOD ^(get|post|put|head|delete|options)$ function ... (params, res) {...} function ... (params, res, next) {...} params.body params.cookies params.headers params.params params.query $TYPE ^(string|String) function ... (...,params: $TYPE, ...) {...}\n ({ params }: Request,res: Response) => {...}\n ({ params }: Request,res: Response, next: NextFunction) =>\n{...}\n body cookies headers params query sendFile ^(sendfile|sendFile)$ path.resolve('logs/'file) res.sendFile(path.resolve('logs/'file),$OPTIONS) res.sendFile(path.resolve('logs/'file),...)", PosixPath('targets/juice-shop/routes/logfileServer.ts'), 'javascript.express.security.audit.express-res-sendfile.express-res-sendfile') match_id = 7d6081ed236222986bd927b8e7ad231bcad099e04899fed18565caf8c096df0a25450fa52b0cc2960190eec06f450c3884b934cc1acd79e50629607512e3b8d9_0
+match_key = ('', PosixPath('targets/juice-shop/routes/login.ts'), 'javascript.sequelize.security.audit.sequelize-injection-express.express-sequelize-injection') match_id = 75218a43ccf9a6b53ce4a4a7f5a8dc1376d4351d9bccc818ba5ee5a30335697fdfc1e1dff42629cc020196b0f24a6855485369ebada4907602866294868acfeb_0
+match_key = ("$APP.$METHOD(..., function $FUNC(req, res) {...}) $APP.$METHOD(..., function $FUNC(req, res, next) {...}) $METHOD ^(get|post|put|head|delete|options)$ function ... (req, res) {...} function ... (req, res, next) {...} req.body req.cookies req.files.$ANYTHING.data.toString('utf8') req.files.$ANYTHING['data'].toString('utf8') req.headers req.params req.query req ({ req }: Request,res: Response) => {...}\n ({ req }: Request,res: Response, next: NextFunction) =>\n{...}\n body cookies files.$ANYTHING.data.toString('utf8') files.$ANYTHING['data'].toString('utf8') headers params query models.sequelize.query(`SELECT * FROM Users WHERE email = 'req.body.email||''' AND password = 'security.hash(req.body.password||'')' AND deletedAt IS NULL,...) sequelize.query(`SELECT * FROM Users WHERE email = 'req.body.email||''' AND password = 'security.hash(req.body.password||'')' AND deletedAt IS NULL,...) `SELECT * FROM Users WHERE email = 'req.body.email||''' AND password = 'security.hash(req.body.password||'')' AND deletedAt IS NULL", PosixPath('targets/juice-shop/routes/login.ts'), 'javascript.sequelize.security.audit.sequelize-injection-express.express-sequelize-injection') match_id = 0a20b2123545a6ce25cd192d521d71ac572f3a96f81ab94d4d076c17aa7062f07002ee1d4ba68ae05c5e9c841da5d13205d557f9540dd776085d0f4d579e3d79_0
+match_key = ("$APP.$METHOD(..., function $FUNC(req, res) {...}) $APP.$METHOD(..., function $FUNC(req, res, next) {...}) $METHOD ^(get|post|put|head|delete|options)$ function ... (req, res) {...} function ... (req, res, next) {...} req.body req.cookies req.files.$ANYTHING.data.toString('utf8') req.files.$ANYTHING['data'].toString('utf8') req.headers req.params req.query req ({ req }: Request,res: Response) => {...}\n ({ req }: Request,res: Response, next: NextFunction) =>\n{...}\n body cookies files.$ANYTHING.data.toString('utf8') files.$ANYTHING['data'].toString('utf8') headers params query models.sequelize.query(`SELECT * FROM Users WHERE email = 'req.body.email||''' AND password = 'security.hash(req.body.password||'')' AND deletedAt IS NULL,...) sequelize.query(`SELECT * FROM Users WHERE email = 'req.body.email||''' AND password = 'security.hash(req.body.password||'')' AND deletedAt IS NULL,...) `SELECT * FROM Users WHERE email = 'req.body.email||''' AND password = 'security.hash(req.body.password||'')' AND deletedAt IS NULL", PosixPath('targets/juice-shop/routes/login.ts'), 'javascript.sequelize.security.audit.sequelize-injection-express.express-sequelize-injection') match_id = 0a20b2123545a6ce25cd192d521d71ac572f3a96f81ab94d4d076c17aa7062f07002ee1d4ba68ae05c5e9c841da5d13205d557f9540dd776085d0f4d579e3d79_0
+match_key = ("$APP.$METHOD(..., function $FUNC(req, res) {...}) $APP.$METHOD(..., function $FUNC(req, res, next) {...}) $METHOD ^(get|post|put|head|delete|options)$ function ... (req, res) {...} function ... (req, res, next) {...} req.body req.cookies req.files.$ANYTHING.data.toString('utf8') req.files.$ANYTHING['data'].toString('utf8') req.headers req.params req.query req ({ req }: Request,res: Response) => {...}\n ({ req }: Request,res: Response, next: NextFunction) =>\n{...}\n body cookies files.$ANYTHING.data.toString('utf8') files.$ANYTHING['data'].toString('utf8') headers params query models.sequelize.query(`SELECT * FROM Users WHERE email = 'req.body.email||''' AND password = 'security.hash(req.body.password||'')' AND deletedAt IS NULL,...) sequelize.query(`SELECT * FROM Users WHERE email = 'req.body.email||''' AND password = 'security.hash(req.body.password||'')' AND deletedAt IS NULL,...) `SELECT * FROM Users WHERE email = 'req.body.email||''' AND password = 'security.hash(req.body.password||'')' AND deletedAt IS NULL", PosixPath('targets/juice-shop/routes/login.ts'), 'javascript.sequelize.security.audit.sequelize-injection-express.express-sequelize-injection') match_id = 0a20b2123545a6ce25cd192d521d71ac572f3a96f81ab94d4d076c17aa7062f07002ee1d4ba68ae05c5e9c841da5d13205d557f9540dd776085d0f4d579e3d79_0
+match_key = ('', PosixPath('targets/juice-shop/routes/quarantineServer.ts'), 'javascript.express.security.audit.express-res-sendfile.express-res-sendfile') match_id = c1894543faa057bac662fd30d295ddf8203a2fdacd425ab241d8806ef09bf42bf86c968e70d06d9069256ab67021ff57611b06ca2f44d53c38c0618ba0dae1a0_0
+match_key = ("$APP.sendFileOD(..., function $FUNC(params, res) {...}) $APP.sendFileOD(..., function $FUNC(params, res, next) {...}) sendFileOD ^(get|post|put|head|delete|options)$ function ... (params, res) {...} function ... (params, res, next) {...} params.body params.cookies params.headers params.params params.query $TYPE ^(string|String) function ... (...,params: $TYPE, ...) {...}\n ({ params }: Request,res: Response) => {...}\n ({ params }: Request,res: Response, next: NextFunction) =>\n{...}\n body cookies headers params query sendFile ^(sendfile|sendFile)$ path.resolve('ftp/quarantine/'file) res.sendFile(path.resolve('ftp/quarantine/'file),$OPTIONS) res.sendFile(path.resolve('ftp/quarantine/'file),...)", PosixPath('targets/juice-shop/routes/quarantineServer.ts'), 'javascript.express.security.audit.express-res-sendfile.express-res-sendfile') match_id = 0cf77c8893ac3d20cf9210dbc25ad92b4cd2bd957cbd5ce59fa710e4228938d71fb8ceed8f9987da2151983e364c90f29ee1e084f00d222d7a7b9ef6007aabd1_0
+match_key = ("$APP.sendFileOD(..., function $FUNC(params, res) {...}) $APP.sendFileOD(..., function $FUNC(params, res, next) {...}) sendFileOD ^(get|post|put|head|delete|options)$ function ... (params, res) {...} function ... (params, res, next) {...} params.body params.cookies params.headers params.params params.query $TYPE ^(string|String) function ... (...,params: $TYPE, ...) {...}\n ({ params }: Request,res: Response) => {...}\n ({ params }: Request,res: Response, next: NextFunction) =>\n{...}\n body cookies headers params query sendFile ^(sendfile|sendFile)$ path.resolve('ftp/quarantine/'file) res.sendFile(path.resolve('ftp/quarantine/'file),$OPTIONS) res.sendFile(path.resolve('ftp/quarantine/'file),...)", PosixPath('targets/juice-shop/routes/quarantineServer.ts'), 'javascript.express.security.audit.express-res-sendfile.express-res-sendfile') match_id = 0cf77c8893ac3d20cf9210dbc25ad92b4cd2bd957cbd5ce59fa710e4228938d71fb8ceed8f9987da2151983e364c90f29ee1e084f00d222d7a7b9ef6007aabd1_0
+match_key = ("$APP.sendFileOD(..., function $FUNC(params, res) {...}) $APP.sendFileOD(..., function $FUNC(params, res, next) {...}) sendFileOD ^(get|post|put|head|delete|options)$ function ... (params, res) {...} function ... (params, res, next) {...} params.body params.cookies params.headers params.params params.query $TYPE ^(string|String) function ... (...,params: $TYPE, ...) {...}\n ({ params }: Request,res: Response) => {...}\n ({ params }: Request,res: Response, next: NextFunction) =>\n{...}\n body cookies headers params query sendFile ^(sendfile|sendFile)$ path.resolve('ftp/quarantine/'file) res.sendFile(path.resolve('ftp/quarantine/'file),$OPTIONS) res.sendFile(path.resolve('ftp/quarantine/'file),...)", PosixPath('targets/juice-shop/routes/quarantineServer.ts'), 'javascript.express.security.audit.express-res-sendfile.express-res-sendfile') match_id = 0cf77c8893ac3d20cf9210dbc25ad92b4cd2bd957cbd5ce59fa710e4228938d71fb8ceed8f9987da2151983e364c90f29ee1e084f00d222d7a7b9ef6007aabd1_0
+match_key = ('', PosixPath('targets/juice-shop/routes/redirect.ts'), 'javascript.express.security.audit.express-open-redirect.express-open-redirect') match_id = 01756fbb87c3ad66966ac60563e6c3cc4b94b72a2c9213e922a6d5c1b54076dac9a73b9a38580c17dac706ee058d90064e882ff2fdf8ed854ff3fc97b95edd94_0
+match_key = ('$APP.$METHOD(..., function $FUNC(query, res) {...}) $APP.$METHOD(..., function $FUNC(query, res, next) {...}) $METHOD ^(get|post|put|head|delete|options)$ function ... (query, res) {...} function ... (query, res, next) {...} query.body query.cookies query.headers query.params query.query query ({ query }: Request,res: Response) => {...}\n ({ query }: Request,res: Response, next: NextFunction) =>\n{...}\n body cookies headers params query toUrl toUrl = query. ... .to\n...\n toUrl = query. ... .to + $...A\n...\n toUrl = query.to[\'...\']\n...\n toUrl = query.to[\'...\'] + $...A\n...     \n toUrl = `${query. ... .to}...`\n...\n toUrl = `${query.to[\'...\']}...`\n...                    \n res.redirect(toUrl + $...FOO) res.redirect(toUrl) res.redirect(`${toUrl}...`) $HTTP ^https?:\\/\\/$ query. ... .to res.redirect("$HTTP"+query. ... .to + $...A) res.redirect("$HTTP"+query. ... .to) res.redirect("$HTTP"+query.to[...] + $...A) res.redirect("$HTTP"+query.to[...]) res.redirect(`$HTTP${query. ... .to}...`) res.redirect(`$HTTP${query.to[...]}...`) query. ... .to res.redirect(query. ... .to + $...A) res.redirect(query. ... .to) res.redirect(`${query. ... .to}...`) query.to res.redirect(query.to[\'...\'] + $...A) res.redirect(query.to[\'...\']) res.redirect(`${query.to[\'...\']}...`)', PosixPath('targets/juice-shop/routes/redirect.ts'), 'javascript.express.security.audit.express-open-redirect.express-open-redirect') match_id = 1848b42933bd1304649cb949b408a91432a660bf3a33a84b8486dced977c74f48c64b08e6930f92f513a6da8b8695a61d0e9e681c6f5488b08e59f8f9900c0b3_0
+match_key = ('$APP.$METHOD(..., function $FUNC(query, res) {...}) $APP.$METHOD(..., function $FUNC(query, res, next) {...}) $METHOD ^(get|post|put|head|delete|options)$ function ... (query, res) {...} function ... (query, res, next) {...} query.body query.cookies query.headers query.params query.query query ({ query }: Request,res: Response) => {...}\n ({ query }: Request,res: Response, next: NextFunction) =>\n{...}\n body cookies headers params query toUrl toUrl = query. ... .to\n...\n toUrl = query. ... .to + $...A\n...\n toUrl = query.to[\'...\']\n...\n toUrl = query.to[\'...\'] + $...A\n...     \n toUrl = `${query. ... .to}...`\n...\n toUrl = `${query.to[\'...\']}...`\n...                    \n res.redirect(toUrl + $...FOO) res.redirect(toUrl) res.redirect(`${toUrl}...`) $HTTP ^https?:\\/\\/$ query. ... .to res.redirect("$HTTP"+query. ... .to + $...A) res.redirect("$HTTP"+query. ... .to) res.redirect("$HTTP"+query.to[...] + $...A) res.redirect("$HTTP"+query.to[...]) res.redirect(`$HTTP${query. ... .to}...`) res.redirect(`$HTTP${query.to[...]}...`) query. ... .to res.redirect(query. ... .to + $...A) res.redirect(query. ... .to) res.redirect(`${query. ... .to}...`) query.to res.redirect(query.to[\'...\'] + $...A) res.redirect(query.to[\'...\']) res.redirect(`${query.to[\'...\']}...`)', PosixPath('targets/juice-shop/routes/redirect.ts'), 'javascript.express.security.audit.express-open-redirect.express-open-redirect') match_id = 1848b42933bd1304649cb949b408a91432a660bf3a33a84b8486dced977c74f48c64b08e6930f92f513a6da8b8695a61d0e9e681c6f5488b08e59f8f9900c0b3_0
+match_key = ('$APP.$METHOD(..., function $FUNC(query, res) {...}) $APP.$METHOD(..., function $FUNC(query, res, next) {...}) $METHOD ^(get|post|put|head|delete|options)$ function ... (query, res) {...} function ... (query, res, next) {...} query.body query.cookies query.headers query.params query.query query ({ query }: Request,res: Response) => {...}\n ({ query }: Request,res: Response, next: NextFunction) =>\n{...}\n body cookies headers params query toUrl toUrl = query. ... .to\n...\n toUrl = query. ... .to + $...A\n...\n toUrl = query.to[\'...\']\n...\n toUrl = query.to[\'...\'] + $...A\n...     \n toUrl = `${query. ... .to}...`\n...\n toUrl = `${query.to[\'...\']}...`\n...                    \n res.redirect(toUrl + $...FOO) res.redirect(toUrl) res.redirect(`${toUrl}...`) $HTTP ^https?:\\/\\/$ query. ... .to res.redirect("$HTTP"+query. ... .to + $...A) res.redirect("$HTTP"+query. ... .to) res.redirect("$HTTP"+query.to[...] + $...A) res.redirect("$HTTP"+query.to[...]) res.redirect(`$HTTP${query. ... .to}...`) res.redirect(`$HTTP${query.to[...]}...`) query. ... .to res.redirect(query. ... .to + $...A) res.redirect(query. ... .to) res.redirect(`${query. ... .to}...`) query.to res.redirect(query.to[\'...\'] + $...A) res.redirect(query.to[\'...\']) res.redirect(`${query.to[\'...\']}...`)', PosixPath('targets/juice-shop/routes/redirect.ts'), 'javascript.express.security.audit.express-open-redirect.express-open-redirect') match_id = 1848b42933bd1304649cb949b408a91432a660bf3a33a84b8486dced977c74f48c64b08e6930f92f513a6da8b8695a61d0e9e681c6f5488b08e59f8f9900c0b3_0
+match_key = ('', PosixPath('targets/juice-shop/routes/search.ts'), 'javascript.sequelize.security.audit.sequelize-injection-express.express-sequelize-injection') match_id = f476f041cdfbb87465050c9ebbcfc13c62caccf83edb06a1a064d37a51f5358d8d94351f1af90de202db92b1552bed8681ef2a040ae2456fda858cbf176ae5e2_0
+match_key = ("$APP.$METHOD(..., function $FUNC(req, res) {...}) $APP.$METHOD(..., function $FUNC(req, res, next) {...}) $METHOD ^(get|post|put|head|delete|options)$ function ... (req, res) {...} function ... (req, res, next) {...} req.body req.cookies req.files.$ANYTHING.data.toString('utf8') req.files.$ANYTHING['data'].toString('utf8') req.headers req.params req.query req ({ req }: Request,res: Response) => {...}\n ({ req }: Request,res: Response, next: NextFunction) =>\n{...}\n body cookies files.$ANYTHING.data.toString('utf8') files.$ANYTHING['data'].toString('utf8') headers params query models.sequelize.query(`SELECT * FROM Products WHERE ((name LIKE '%criteria%' OR description LIKE '%criteria%') AND deletedAt IS NULL) ORDER BY name,...) sequelize.query(`SELECT * FROM Products WHERE ((name LIKE '%criteria%' OR description LIKE '%criteria%') AND deletedAt IS NULL) ORDER BY name,...) `SELECT * FROM Products WHERE ((name LIKE '%criteria%' OR description LIKE '%criteria%') AND deletedAt IS NULL) ORDER BY name", PosixPath('targets/juice-shop/routes/search.ts'), 'javascript.sequelize.security.audit.sequelize-injection-express.express-sequelize-injection') match_id = a16e5d8a0bd66d163ca4d204e91e724a946627b90daf0505a4f42556fa7fd5bad0c1381dae141fb6efb2ee474f5412e6972dd3255fc67795608bc45dec0ce3b4_0
+match_key = ("$APP.$METHOD(..., function $FUNC(req, res) {...}) $APP.$METHOD(..., function $FUNC(req, res, next) {...}) $METHOD ^(get|post|put|head|delete|options)$ function ... (req, res) {...} function ... (req, res, next) {...} req.body req.cookies req.files.$ANYTHING.data.toString('utf8') req.files.$ANYTHING['data'].toString('utf8') req.headers req.params req.query req ({ req }: Request,res: Response) => {...}\n ({ req }: Request,res: Response, next: NextFunction) =>\n{...}\n body cookies files.$ANYTHING.data.toString('utf8') files.$ANYTHING['data'].toString('utf8') headers params query models.sequelize.query(`SELECT * FROM Products WHERE ((name LIKE '%criteria%' OR description LIKE '%criteria%') AND deletedAt IS NULL) ORDER BY name,...) sequelize.query(`SELECT * FROM Products WHERE ((name LIKE '%criteria%' OR description LIKE '%criteria%') AND deletedAt IS NULL) ORDER BY name,...) `SELECT * FROM Products WHERE ((name LIKE '%criteria%' OR description LIKE '%criteria%') AND deletedAt IS NULL) ORDER BY name", PosixPath('targets/juice-shop/routes/search.ts'), 'javascript.sequelize.security.audit.sequelize-injection-express.express-sequelize-injection') match_id = a16e5d8a0bd66d163ca4d204e91e724a946627b90daf0505a4f42556fa7fd5bad0c1381dae141fb6efb2ee474f5412e6972dd3255fc67795608bc45dec0ce3b4_0
+match_key = ("$APP.$METHOD(..., function $FUNC(req, res) {...}) $APP.$METHOD(..., function $FUNC(req, res, next) {...}) $METHOD ^(get|post|put|head|delete|options)$ function ... (req, res) {...} function ... (req, res, next) {...} req.body req.cookies req.files.$ANYTHING.data.toString('utf8') req.files.$ANYTHING['data'].toString('utf8') req.headers req.params req.query req ({ req }: Request,res: Response) => {...}\n ({ req }: Request,res: Response, next: NextFunction) =>\n{...}\n body cookies files.$ANYTHING.data.toString('utf8') files.$ANYTHING['data'].toString('utf8') headers params query models.sequelize.query(`SELECT * FROM Products WHERE ((name LIKE '%criteria%' OR description LIKE '%criteria%') AND deletedAt IS NULL) ORDER BY name,...) sequelize.query(`SELECT * FROM Products WHERE ((name LIKE '%criteria%' OR description LIKE '%criteria%') AND deletedAt IS NULL) ORDER BY name,...) `SELECT * FROM Products WHERE ((name LIKE '%criteria%' OR description LIKE '%criteria%') AND deletedAt IS NULL) ORDER BY name", PosixPath('targets/juice-shop/routes/search.ts'), 'javascript.sequelize.security.audit.sequelize-injection-express.express-sequelize-injection') match_id = a16e5d8a0bd66d163ca4d204e91e724a946627b90daf0505a4f42556fa7fd5bad0c1381dae141fb6efb2ee474f5412e6972dd3255fc67795608bc45dec0ce3b4_0
+match_key = ('', PosixPath('targets/juice-shop/routes/userProfile.ts'), 'javascript.lang.security.audit.code-string-concat.code-string-concat') match_id = 01feb35d080291e97ffa1c9380f4503c19b6e717efb57a5e63713303f431faadc8675b06ec92509cb25d03743607dafb5e7735dda6e81a07c21cfdc7336a5d9e_0
+match_key = ("$APP.$METHOD(..., function $FUNC(req, res) {...}) $APP.$METHOD(..., function $FUNC(req, res, next) {...}) $METHOD ^(get|post|put|head|delete|options)$ function ... (req, res) {...} function ... (req, res, next) {...} req.body req.cookies req.headers req.params req.query $IMPORT().query.$VALUE $PROPS $ROUTER = $IMPORT()\n...\n const { ...,$PROPS,... } = $ROUTER.query\n...\n let { ...,$PROPS,... } = $ROUTER.query\n...\n var { ...,$PROPS,... } = $ROUTER.query\n...\n $ROUTER = $IMPORT()\n...\n $ROUTER.query.$VALUE \n import $IMPORT from 'next/router';\n...\n import { ...,$IMPORT,... } from 'next/router'\n...\n eval(...)\n", PosixPath('targets/juice-shop/routes/userProfile.ts'), 'javascript.lang.security.audit.code-string-concat.code-string-concat') match_id = 437d1187e6e6f13d7b4badb9165507b2a87018c3d74b493e094e416559cc956354165817a8d6683c1bc093d6eb353a384de0caf89a31c8dd15173c10df8dd774_0
+match_key = ("$APP.$METHOD(..., function $FUNC(req, res) {...}) $APP.$METHOD(..., function $FUNC(req, res, next) {...}) $METHOD ^(get|post|put|head|delete|options)$ function ... (req, res) {...} function ... (req, res, next) {...} req.body req.cookies req.headers req.params req.query $IMPORT().query.$VALUE $PROPS $ROUTER = $IMPORT()\n...\n const { ...,$PROPS,... } = $ROUTER.query\n...\n let { ...,$PROPS,... } = $ROUTER.query\n...\n var { ...,$PROPS,... } = $ROUTER.query\n...\n $ROUTER = $IMPORT()\n...\n $ROUTER.query.$VALUE \n import $IMPORT from 'next/router';\n...\n import { ...,$IMPORT,... } from 'next/router'\n...\n eval(...)\n", PosixPath('targets/juice-shop/routes/userProfile.ts'), 'javascript.lang.security.audit.code-string-concat.code-string-concat') match_id = 437d1187e6e6f13d7b4badb9165507b2a87018c3d74b493e094e416559cc956354165817a8d6683c1bc093d6eb353a384de0caf89a31c8dd15173c10df8dd774_0
+match_key = ("$APP.$METHOD(..., function $FUNC(req, res) {...}) $APP.$METHOD(..., function $FUNC(req, res, next) {...}) $METHOD ^(get|post|put|head|delete|options)$ function ... (req, res) {...} function ... (req, res, next) {...} req.body req.cookies req.headers req.params req.query $IMPORT().query.$VALUE $PROPS $ROUTER = $IMPORT()\n...\n const { ...,$PROPS,... } = $ROUTER.query\n...\n let { ...,$PROPS,... } = $ROUTER.query\n...\n var { ...,$PROPS,... } = $ROUTER.query\n...\n $ROUTER = $IMPORT()\n...\n $ROUTER.query.$VALUE \n import $IMPORT from 'next/router';\n...\n import { ...,$IMPORT,... } from 'next/router'\n...\n eval(...)\n", PosixPath('targets/juice-shop/routes/userProfile.ts'), 'javascript.lang.security.audit.code-string-concat.code-string-concat') match_id = 437d1187e6e6f13d7b4badb9165507b2a87018c3d74b493e094e416559cc956354165817a8d6683c1bc093d6eb353a384de0caf89a31c8dd15173c10df8dd774_0
+semgrep ran in 0:00:24.094863 on 63 files
+findings summary: 5 warning, 3 error, 0 info, 0 medium
+SCA findings adjustment: No SCA rules to adjust
+[00.04][INFO]: Executed as: /usr/lib/python3.12/site-packages/semgrep/bin/semgrep-core-proprietary -rpc -debug
+[00.04][INFO]: Version: 1.188.0 (21a62b9114)
+[00.04][DEBUG](default): Setting memory policy to balanced
+[00.04][INFO]: Proxy was configured with { Proxy.http_proxy = None;
+                                           https_proxy = None;
+                                           all_proxy = None; no_proxy = None;
+                                           credentials = <opaque> }
+Getting API token from settings file
+No API token found in settings file
+
+
+┌─────────────────┐
+│ 8 Code Findings │
+└─────────────────┘
+
+    targets/juice-shop/routes/fileServer.ts
+    ❯❱ javascript.express.security.audit.express-res-sendfile.express-res-sendfile
+          ❰❰ Blocking ❱❱
+          The application processes user-input, this is passed to res.sendFile which can allow an attacker to
+          arbitrarily read files on the system through path traversal. It is recommended to perform input
+          validation in addition to canonicalizing the path. This allows you to validate the path against the
+          intended directory it should be accessing.
+          Details: https://sg.run/7DJk
+
+           32┆ res.sendFile(path.resolve('ftp/', file))
+
+    targets/juice-shop/routes/keyServer.ts
+    ❯❱ javascript.express.security.audit.express-res-sendfile.express-res-sendfile
+          ❰❰ Blocking ❱❱
+          The application processes user-input, this is passed to res.sendFile which can allow an attacker to
+          arbitrarily read files on the system through path traversal. It is recommended to perform input
+          validation in addition to canonicalizing the path. This allows you to validate the path against the
+          intended directory it should be accessing.
+          Details: https://sg.run/7DJk
+
+           14┆ res.sendFile(path.resolve('encryptionkeys/', file))
+
+    targets/juice-shop/routes/logfileServer.ts
+    ❯❱ javascript.express.security.audit.express-res-sendfile.express-res-sendfile
+          ❰❰ Blocking ❱❱
+          The application processes user-input, this is passed to res.sendFile which can allow an attacker to
+          arbitrarily read files on the system through path traversal. It is recommended to perform input
+          validation in addition to canonicalizing the path. This allows you to validate the path against the
+          intended directory it should be accessing.
+          Details: https://sg.run/7DJk
+
+           14┆ res.sendFile(path.resolve('logs/', file))
+
+    targets/juice-shop/routes/login.ts
+   ❯❯❱ javascript.sequelize.security.audit.sequelize-injection-express.express-sequelize-injection
+          ❰❰ Blocking ❱❱
+          Detected a sequelize statement that is tainted by user-input. This could lead to SQL injection if
+          the variable is user-controlled and is not properly sanitized. In order to prevent SQL injection, it
+          is recommended to use parameterized queries or prepared statements.
+          Details: https://sg.run/gjoe
+
+           34┆ models.sequelize.query(`SELECT * FROM Users WHERE email = '${req.body.email || ''}' AND
+               password = '${security.hash(req.body.password || '')}' AND deletedAt IS NULL`, { model:
+               UserModel, plain: true }) // vuln-code-snippet vuln-line loginAdminChallenge
+               loginBenderChallenge loginJimChallenge
+
+    targets/juice-shop/routes/quarantineServer.ts
+    ❯❱ javascript.express.security.audit.express-res-sendfile.express-res-sendfile
+          ❰❰ Blocking ❱❱
+          The application processes user-input, this is passed to res.sendFile which can allow an attacker to
+          arbitrarily read files on the system through path traversal. It is recommended to perform input
+          validation in addition to canonicalizing the path. This allows you to validate the path against the
+          intended directory it should be accessing.
+          Details: https://sg.run/7DJk
+
+           14┆ res.sendFile(path.resolve('ftp/quarantine/', file))
+
+    targets/juice-shop/routes/redirect.ts
+    ❯❱ javascript.express.security.audit.express-open-redirect.express-open-redirect
+          ❰❰ Blocking ❱❱
+          The application redirects to a URL specified by user-supplied input `query` that is not validated.
+          This could redirect users to malicious locations. Consider using an allow-list approach to validate
+          URLs, or warn users they are being redirected to a third-party website.
+          Details: https://sg.run/EpoP
+
+           18┆ res.redirect(toUrl)
+
+    targets/juice-shop/routes/search.ts
+   ❯❯❱ javascript.sequelize.security.audit.sequelize-injection-express.express-sequelize-injection
+          ❰❰ Blocking ❱❱
+          Detected a sequelize statement that is tainted by user-input. This could lead to SQL injection if
+          the variable is user-controlled and is not properly sanitized. In order to prevent SQL injection, it
+          is recommended to use parameterized queries or prepared statements.
+          Details: https://sg.run/gjoe
+
+           23┆ models.sequelize.query(`SELECT * FROM Products WHERE ((name LIKE '%${criteria}%' OR
+               description LIKE '%${criteria}%') AND deletedAt IS NULL) ORDER BY name`) // vuln-code-
+               snippet vuln-line unionSqlInjectionChallenge dbSchemaChallenge
+
+    targets/juice-shop/routes/userProfile.ts
+   ❯❯❱ javascript.lang.security.audit.code-string-concat.code-string-concat
+          ❰❰ Blocking ❱❱
+          Found data from an Express or Next web request flowing to `eval`. If this data is user-controllable
+          this can lead to execution of arbitrary system commands in the context of your application process.
+          Avoid `eval` whenever possible.
+          Details: https://sg.run/96Yk
+
+           65┆ username = eval(code) // eslint-disable-line no-eval
+

@@ -1,0 +1,8 @@
+{
+  "comment": "Locations confirmed by manual exploitation during triage (see findings/). They are raised to P1.",
+  "confirmed": [
+    {"id": "F-003", "location": "routes/login.ts", "line": 34},
+    {"id": "F-004", "location": "routes/redirect.ts", "line": 18},
+    {"id": "F-004", "location": "/redirect", "line": null}
+  ]
+}

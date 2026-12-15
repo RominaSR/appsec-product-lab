@@ -1,0 +1,18 @@
+rules:
+  - id: sequelize-raw-query-interpolation
+    languages: [typescript, javascript]
+    severity: ERROR
+    message: >-
+      Raw SQL query built with a template literal: a value inserted with ${...}
+      becomes part of the SQL text, so user input can change the query (SQL injection).
+      Pass values separately with bind parameters ({ bind: { ... } }) or use the ORM
+      (Model.findOne({ where: { ... } })).
+    metadata:
+      cwe: "CWE-89: Improper Neutralization of Special Elements used in an SQL Command"
+      owasp: "A05:2025 - Injection"
+      category: security
+      confidence: HIGH
+      references:
+        - https://cwe.mitre.org/data/definitions/89.html
+        - https://sequelize.org/docs/v6/core-concepts/raw-queries/
+    pattern: $DB.query(`...${$X}...`, ...)

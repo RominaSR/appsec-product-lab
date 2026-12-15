@@ -1,0 +1,9 @@
+{"matches": [
+ {"vulnerability": {"id": "GHSA-c7hr-j4mj-j2w6", "severity": "Critical", "fix": {"versions": ["4.2.2"], "state": "fixed"},
+   "epss": [{"cve": "CVE-2015-9235", "epss": 0.059, "percentile": 0.93}]},
+  "relatedVulnerabilities": [{"id": "CVE-2015-9235"}],
+  "artifact": {"name": "jsonwebtoken", "version": "0.4.0", "type": "npm", "purl": "pkg:npm/jsonwebtoken@0.4.0"}},
+ {"vulnerability": {"id": "CVE-2018-20796", "severity": "Negligible", "fix": {"versions": [], "state": "wont-fix"},
+   "epss": [{"cve": "CVE-2018-20796", "epss": 0.058, "percentile": 0.90}]},
+  "artifact": {"name": "libc6", "version": "2.41-12", "type": "deb", "purl": "pkg:deb/debian/libc6@2.41-12"}}
+]}
