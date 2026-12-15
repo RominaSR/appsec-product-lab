@@ -70,12 +70,6 @@ Each document lists the exact commands it used, with every option explained.
 - Tools overlap far less than expected, so correlation between SAST and DAST is the strongest signal.
 - Every confirmed finding should become a rule or a regression test.
 
-## Next steps
-
-- Firmware: extract and review OWASP IoTGoat (OpenWrt), SBOM from the root filesystem, VEX and a security bulletin
-- CI/CD: run SAST, SCA and DAST in GitHub Actions with gates on high-confidence findings
-- Precision and recall of the SAST rules measured against Juice Shop's known-vulnerability markers
-
 ## Ethics
 
 All testing ran on my own machine against intentionally vulnerable software. Active scans and exploitation were limited to the local lab. No real credentials are used or published.
