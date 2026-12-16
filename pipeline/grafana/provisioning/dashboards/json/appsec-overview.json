@@ -373,6 +373,39 @@
           "rawSql": "SELECT location, line, tools, tool_count FROM v_code_correlation ORDER BY tool_count DESC, location"
         }
       ]
+    },
+    {
+      "type": "barchart",
+      "title": "Top 10 CWE",
+      "datasource": {
+        "type": "grafana-postgresql-datasource",
+        "uid": "appsec-pg"
+      },
+      "gridPos": {
+        "x": 0,
+        "y": 31,
+        "w": 24,
+        "h": 9
+      },
+      "targets": [
+        {
+          "refId": "A",
+          "datasource": {
+            "type": "grafana-postgresql-datasource",
+            "uid": "appsec-pg"
+          },
+          "format": "table",
+          "rawQuery": true,
+          "editorMode": "code",
+          "rawSql": "SELECT cwe, count(*) AS findings FROM finding WHERE cwe IS NOT NULL GROUP BY cwe ORDER BY findings DESC LIMIT 10"
+        }
+      ],
+      "options": {
+        "xField": "cwe",
+        "legend": {
+          "showLegend": false
+        }
+      }
     }
   ]
 }

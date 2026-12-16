@@ -1,0 +1,103 @@
+# AppSec pipeline: the lab's manual steps, automated on every push.
+# Juice Shop is vulnerable on purpose, so scans REPORT and never block here.
+# In a real product, the "gate" steps would fail the build on high-confidence P1 findings.
+name: appsec
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+env:
+  JUICE_SHOP_VERSION: v20.5.0
+
+jobs:
+  unit-tests:
+    name: Aggregator unit tests (Python + PostgreSQL)
+    runs-on: ubuntu-latest
+    services:
+      postgres:
+        image: postgres:16
+        env:
+          POSTGRES_DB: appsec
+          POSTGRES_USER: appsec
+          POSTGRES_PASSWORD: ci-only-password
+        ports: ["5432:5432"]
+        options: >-
+          --health-cmd "pg_isready -U appsec" --health-interval 5s --health-retries 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Install dependencies
+        run: pip install "psycopg[binary]" pytest
+      - name: Run tests, including the database test
+        working-directory: pipeline/aggregator
+        env:
+          TEST_DATABASE_URL: postgresql://appsec:ci-only-password@localhost:5432/appsec
+        run: pytest -v
+
+  sast:
+    name: SAST (Semgrep)
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Clone the target at a fixed version
+        run: git clone --depth 1 --branch "$JUICE_SHOP_VERSION" https://github.com/juice-shop/juice-shop.git targets/juice-shop
+      - name: Test the custom rule
+        run: docker run --rm -v "$PWD:/work" -w /work semgrep/semgrep semgrep --test rules/
+      - name: Scan with registry rules and the custom rule
+        run: >
+          docker run --rm -v "$PWD:/work" -w /work semgrep/semgrep semgrep scan
+          --config p/owasp-top-ten --config p/javascript --config p/typescript --config rules/sequelize-raw-query-interpolation.yaml
+          --metrics=off --no-git-ignore
+          --json-output=reports/semgrep.json --sarif-output=reports/semgrep.sarif
+          targets/juice-shop/routes targets/juice-shop/lib targets/juice-shop/models targets/juice-shop/server.ts
+      - uses: actions/upload-artifact@v4
+        with:
+          name: semgrep
+          path: reports/semgrep.*
+
+  sca:
+    name: SBOM (Syft) + SCA (Grype)
+    runs-on: ubuntu-latest
+    steps:
+      - name: Generate the SBOM of the container image
+        run: |
+          mkdir -p reports
+          docker run --rm -v /var/run/docker.sock:/var/run/docker.sock -v "$PWD/reports:/out" anchore/syft:latest \
+            bkimminich/juice-shop -o cyclonedx-json=/out/sbom-juice-shop.cdx.json
+      - name: Match the SBOM against vulnerability databases
+        run: |
+          docker run --rm -v "$PWD/reports:/out" anchore/grype:latest sbom:/out/sbom-juice-shop.cdx.json -o json --file /out/grype.json
+          docker run --rm -v "$PWD/reports:/out" anchore/grype:latest sbom:/out/sbom-juice-shop.cdx.json -o table
+      - uses: actions/upload-artifact@v4
+        with:
+          name: sbom-and-grype
+          path: reports/
+
+  dast:
+    name: DAST (ZAP baseline)
+    runs-on: ubuntu-latest
+    services:
+      juice-shop:
+        image: bkimminich/juice-shop
+        ports: ["3000:3000"]
+    steps:
+      - name: Wait for the application
+        run: |
+          for i in $(seq 1 30); do curl -fs http://localhost:3000 > /dev/null && exit 0; sleep 2; done; exit 1
+      - name: Passive scan
+        run: |
+          mkdir -p reports && chmod 777 reports
+          docker run --rm --network host -v "$PWD/reports:/zap/wrk:rw" ghcr.io/zaproxy/zaproxy:stable \
+            zap-baseline.py -t http://localhost:3000 -r zap-baseline.html -J zap-baseline.json -I
+      - uses: actions/upload-artifact@v4
+        with:
+          name: zap-baseline
+          path: reports/
